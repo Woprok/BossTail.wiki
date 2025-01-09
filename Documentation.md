@@ -1,0 +1,1 @@
+Here will be project documentation, not so soon
