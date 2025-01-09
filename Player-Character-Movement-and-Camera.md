@@ -7,10 +7,10 @@ Character needs to be able to react and dodge fast projectiles and attacks with 
 ## Movement
 
 ### Controls:
-*** WASD - navigation in world**
-*** Space - jump**
-_* Shift - dash_
-_* Ctrl - crouch_
+* WASD - navigation in world
+* Space - jump
+* Shift - dash
+* Ctrl - crouch
 
 ## Camera
 Camera should be behind the character in reasonable distance
@@ -19,4 +19,4 @@ Examples:
 ![Genshin-Impact01032021-021302-51264](https://github.com/user-attachments/assets/d8913e6f-75c4-4ae1-b1ee-516f2c1af081)
 
 ### Controls:
-*** Mouse - moves around the camera at reasonable pace**
+* Mouse - moves around the camera at reasonable pace
