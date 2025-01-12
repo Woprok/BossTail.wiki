@@ -1,1 +1,0 @@
-* [Game Design](https://github.com/Woprok/BossTail/wiki/Game-Design-Document)
