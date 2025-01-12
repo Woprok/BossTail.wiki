@@ -1,9 +1,9 @@
 Welcome to the BossTail wiki!
 
-# Project Description
+## Project Description
 
-# Design
+## Design
 
-# Project Guidelines
+## Project Guidelines
 
-# Documentation
+## Documentation
