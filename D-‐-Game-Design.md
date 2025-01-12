@@ -3,4 +3,5 @@ Pages:
 * **D1 - Character**
   * [Character movement](https://github.com/Woprok/BossTail/wiki/D1-Character-Movement)
   * [Character camera](https://github.com/Woprok/BossTail/wiki/D1-Character-Camera)
-* [Combat Systems](https://github.com/Woprok/BossTail/wiki/D1-Combat-System)
+* **D2 - Combat**
+  * [Combat Systems](https://github.com/Woprok/BossTail/wiki/D1-Combat)
