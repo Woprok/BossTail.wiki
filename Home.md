@@ -4,6 +4,8 @@ Welcome to the BossTail wiki!
 
 ## Design
 
-## Project Guidelines
+## Project Setup, Code, Tools...
+* [Code Guidelines](https://github.com/Woprok/BossTail/wiki/Code-Guidelines)
+* [Tools & Software](https://github.com/Woprok/BossTail/wiki/Tools-and-Software)
 
 ## Documentation
