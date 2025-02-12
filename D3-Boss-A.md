@@ -16,6 +16,7 @@ Unique mechanic: Fly (Insect)
 - Fly can be picked up
 - Fly can be thrown, similar to rock throwing
 - If Fly lands in Frog reach, Frog will try to eat it with tongue
+- If group of fly is stacked in a place, frog will try to reach that place / move there (TODO figure out how to indicate this to player)
 
 - each phase has Frog new healthbar
 - each phase additional attacks are added
