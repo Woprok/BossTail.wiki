@@ -25,8 +25,9 @@ Mouse Wheel - Change distance to slightly closer or further from player characte
 H - Reset camera to default position
 
 ### Notes:
-Keybinds are not mandatory to be on the aforementioned keys
-Camera Speed & Rotation Speed, as well as Character focusing boss are to be determined, based on how it will feel. Select what is reasonable. Goal is for camera to work well with dynamic character movement and allow player to see what is happening on the battlefield easily.
+Keybinds are not mandatory to be on the aforementioned keys.   
+Camera Speed & Rotation Speed, as well as Character focusing boss are to be determined, based on how it will feel. Select what is reasonable.   
+Goal is for camera to work well with dynamic character movement and allow player to see what is happening on the battlefield easily.
 
 ## Movement
 Camera should react to certain sudden or larger character movements by easing the camera movement, before regaining the expected position.
