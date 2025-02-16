@@ -18,6 +18,9 @@ Player can at any time reset camera to default position behind the player charac
 ## Focusing Camera on Boss
 Player can at any time press key to focus camera on the boss. Camera and Character will change orientation toward the boss.
 
+Examples:  
+https://www.youtube.com/watch?v=gZWsDKLzXyA
+
 ## Controls  
 Tab - Focus / Rotate camera on the boss
 Mouse - Moves around the camera at reasonable pace
