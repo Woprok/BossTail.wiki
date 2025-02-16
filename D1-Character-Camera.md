@@ -35,5 +35,8 @@ Goal is for camera to work well with dynamic character movement and allow player
 ## Movement
 Camera should react to certain sudden or larger character movements by easing the camera movement, before regaining the expected position.
 
+Examples:
+https://www.youtube.com/watch?v=d4ABSclFad8
+
 ## Combat & Damage
 Whenever player takes damage camera should acknowledge this by small and short screenshake. 
