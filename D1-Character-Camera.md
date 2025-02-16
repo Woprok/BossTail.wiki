@@ -6,7 +6,7 @@ Following games showcase the overall idea.
 ![Devil-May-Cry-507202020-105727-31093](https://github.com/user-attachments/assets/ba95b9ca-a312-4c93-8d72-111f2302da1b)
 ![Genshin-Impact01032021-021302-51264](https://github.com/user-attachments/assets/d8913e6f-75c4-4ae1-b1ee-516f2c1af081)
 
-Examples:
+Examples:  
 https://www.youtube.com/watch?v=d4ABSclFad8
 
 ## Distance  
@@ -18,7 +18,7 @@ Camera follows the player around, keeping the position as changed by player.
 ## Resetting Camera
 Player can at any time reset camera to default position behind the player character.
 
-Examples:
+Examples:  
 https://www.youtube.com/watch?v=sT88jnkSn-M
 
 ## Focusing Camera on Boss
