@@ -27,10 +27,9 @@ Player can jump from ground. Holding jump button increases jump height. Player s
 ### Air Movement
 Player can jump and change direction mid air. Player should be able to change movement direction in air, including fully reversing it to land on ~same spot as he started the jump from.
 
-
-### Land Impact
-
 ### Force Landing
+Player can end the jump / force landing at any point. Increasing vertical speed down to maximum.
+On impact player can destroy fragile platforms, floor or deal damage to some enemies.
 
 ## Dash
 
