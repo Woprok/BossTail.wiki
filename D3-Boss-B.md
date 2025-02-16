@@ -25,3 +25,5 @@ Phases:
 1. Train vs Snake (Attacked on plains)
 2. Train vs Snake (Tunnel)
 3. Player vs Snake (Climbing and dodging large snake as he tries to eat the player)
+Train passangers mouses ? snake eats them, player has to throw/kick them away from the wagons that are about to be eaten / smashed by snake
+Train is fully destroyed in phase 3
