@@ -28,3 +28,4 @@ Phases:
 Train passangers mouses ? snake eats them, player has to throw/kick them away from the wagons that are about to be eaten / smashed by snake
 Train is fully destroyed in phase 3
 Snake can be distracted by shiny things
+Multiple trains ?
