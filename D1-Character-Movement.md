@@ -6,7 +6,7 @@ Character needs to be able to react and dodge fast projectiles and attacks with 
 Additionally large part of the gameplay is movement, thus we expect to utilize lot of platforming in boss fights.
 
 Different movement across different games:  
-https://www.youtube.com/watch?v=d8NqxK6xsgA&list=PL9omQmxvu8uRHgYUxL4gKyNYXy1I-JuXC
+https://www.youtube.com/watch?v=d8NqxK6xsgA&list=PL9omQmxvu8uRHgYUxL4gKyNYXy1I-JuXC  
 In general our aim is for Character movement that feels Light, Dynamic and is Precise.
 Thus the character animations need to feel dynamic and fast. Game has to avoid system such as stamina that can severely slow down the movement.
 Slow or long animations play big part in making it feel slow or sluggish / unresponsive. 
