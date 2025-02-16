@@ -1,8 +1,15 @@
-A boss
+# Giant Frog
 
-Current Idea: Giant Frog
-Using the idea from Onepage Design and transforming Dragon to Frog
+## Landscape
+Giant frog is fought in the swamp terrain.
 
+### Unique Features
+
+## Boss Attacks
+
+## Behavior
+
+## Unique Mechanics
 - Frog is in middle of a pond
 - Frog jumps between various platforms floating on the pond
 - Feeding frog with fly
