@@ -20,13 +20,13 @@ Player can move character in 3D world in any direction.
 * Shift - dash
 * Ctrl - crouch / slide
 
-## Directional Movement
-
 ## Jump
 
 Player can jump from ground. Holding jump button increases jump height. Player should be able to control his direction in the air, so character can land or change landing destination.
 
 ### Air Movement
+Player can jump and change direction mid air. Player should be able to change movement direction in air, including fully reversing it to land on ~same spot as he started the jump from.
+
 
 ### Land Impact
 
