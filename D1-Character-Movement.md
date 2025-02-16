@@ -21,6 +21,12 @@ Additionally large part of the gameplay is movement, thus we expect to utilize l
 
 Player can jump from ground. Holding jump button increases jump height. Player should be able to control his direction in the air, so character can land or change landing destination.
 
+### Air Movement
+
+### Land Impact
+
+### Force Landing
+
 ## Dash
 
 Player can dash once in a while (~1.5 cooldown, 0.5 duration of dash), allowing him move in direction he is facing, closing larger distance "instantly" 
