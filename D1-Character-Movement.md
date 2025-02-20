@@ -31,11 +31,17 @@ Player can jump and change direction mid air. Player should be able to change mo
 Player can end the jump / force landing at any point. Increasing vertical speed down to maximum.
 On impact player can destroy fragile platforms, floor or deal damage to some enemies.
 
+### Coyote Time
+Player does not need to be punished for wrongly timing the jump from edge, so small time ~0.1 sec to allow jump during the fall.
+
+
 ## Dash
 
-Player can dash once in a while (~1.5 cooldown, 0.5 duration of dash), allowing him move in direction he is facing, closing larger distance "instantly" 
+Player can dash once in a while (~1.5 cooldown, 0.5 duration of dash), allowing him move in direction he is facing, closing larger distance "instantly"
+Player is not immune during the dash 
 
 ## Crouch
 
 Player can crouch, reducing his height by half. 
 Pressing crouch while moving character will slide along the ground
+Player is not immune during the slide
