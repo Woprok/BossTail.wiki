@@ -25,7 +25,9 @@ Deal damage while avoiding its first set of attacks.
 Stone platforms are stable and unbreakable.  
 Lily pads float but can sink if stood on for too long or if damaged by the frog’s attacks.  
 
+Environment:
 
+5 stones platform in X shape. Several lilies around in various distances from each other.  
 
 ### Phase 2 – The Boiling Swamp
 **Setting:** The once-tranquil pond begins to boil, with bursts of superheated bubbles rising to the surface.  
@@ -49,6 +51,10 @@ Avoid scalding bursts and plan jumps carefully.
 Flies can be knocked out of the air, picked up, and thrown.
 If a fly lands within the frog’s reach, it will attempt to eat it with its tongue.
 If multiple flies are stacked in an area, the frog will move toward that location. (TODO: Find a way to signal this to the player.)
+
+Environment:  
+Spikes on the sides of platforms.  
+Lilies and stone platforms remains, additional platforms are revealed as the water level dropped
 
 ### Phase 3 – Volcanic Chaos
 Setting: The swamp has inexplicably turned into a volcanic pit, with pools of lava replacing the water.
