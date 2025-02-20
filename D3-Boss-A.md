@@ -1,53 +1,75 @@
-# Giant Frog
+#Boss Fight: The Abyssal Croaker (The Giant Frog)
+##Concept Summary
+A massive, unpredictable frog dominates a hazardous swamp, forcing the player to navigate unstable terrain while managing its erratic jumps, powerful tongue attacks, and environmental dangers. As the battle progresses, the swamp itself transforms into a boiling pit and eventually a volcanic nightmare, adding new movement and survival challenges.
 
-## Landscape
-Giant frog is fought in the swamp terrain.
+**Theme:** Frog, bubbles, fly, swamp, water
 
-### Unique Features
+##Phase Breakdown
+###Phase 1 – Awakening the Slumbering Giant
+**Setting:** A serene swamp with floating lily pads and sturdy stone platforms.  
 
-## Boss Attacks
+**Boss Behavior:**  
 
-## Behavior
+The frog lazily rests in the middle of the pond.  
+Upon being disturbed, it becomes aggressive but remains somewhat sluggish.  
+Moves between solid platforms after being hit, randomly or in a set pattern.  
+**Player Objective:**  
 
-## Unique Mechanics
-- Frog is in middle of a pond
-- Frog jumps between various platforms floating on the pond
-- Feeding frog with fly
-- Fighting fly / Capturing Fly
-- Tongue Attack by frog
-- Slam Attack by frog
-- Spit Attack by frog
+Reach the frog by jumping across floating platforms.  
+Deal damage while avoiding its first set of attacks.  
+**Boss Attacks:**  
 
-Unique mechanic: Fly (Insect)
-- Fly can be knocked by being hit
-- Fly can be picked up
-- Fly can be thrown, similar to rock throwing
-- If Fly lands in Frog reach, Frog will try to eat it with tongue
-- If group of fly is stacked in a place, frog will try to reach that place / move there (TODO figure out how to indicate this to player)
+- **Spit Attack:** A glob of sticky liquid that slows movement.  
+- **Tongue Grab:** The frog attempts to snatch and throw the player away. The extended tongue remains vulnerable for a short window.  
+**Platform Mechanics:**  
+Stone platforms are stable and unbreakable.  
+Lily pads float but can sink if stood on for too long or if damaged by the frog’s attacks.  
 
-- each phase has Frog new healthbar
-- each phase additional attacks are added
-- attacks from previous phase are kept
 
-1. Phase - Player disturbs chilling frog
-- Frog in nice pond of water
-- Player needs to reach frog by jumping on the platforms (leafs ?)
-- Frog after hit jumps to different platform (randomly selected)
-- Frog will spit on player
-- Frog will try to catch player with tongue and throw him away
-  - Tongue will stay extended for few seconds, vulnerable to attacks
-- Stage has stone platforms that are durable and unbreakable.
-  - Frog is always jumping between these platforms, randomly or in some pattern
-- Stage has leaf platforms floating on water that are destroy-able / sinkable
 
-2. Phase - Pond is Boiling?
-- Don't ask why, I don't know myself
-- Frog in boiling pond of water
-- Hot Bubbles utilized for jumping (breaking)
-- Player needs to reach frog by jumping on the platforms and bubbles
-- Frog Occupies higher position, introduction of vertical jumping challenges
-- Frog after hit knocks player away from Frog current spot
+###Phase 2 – The Boiling Swamp
+**Setting:** The once-tranquil pond begins to boil, with bursts of superheated bubbles rising to the surface.  
+Water level is lowered, adding vertical challenges.
 
-3. Phase - Why are we fighting in middle of Volcano?
-- Frog in pond of lava
-- Avoiding Lava Bubbles
+**Boss Behavior:**  
+
+The frog now occupies a higher position, requiring vertical jumps.   
+It becomes more erratic, aggressively knocking the player back after each successful hit.   
+It actively moves towards clusters of flies if they are grouped together.   
+**Player Objective:**   
+
+Use bouncing bubbles and remaining platforms to reach the frog.  
+Avoid scalding bursts and plan jumps carefully.  
+**Boss Attacks (New Additions):**  
+
+**Bubble Burst:** Exploding steam pockets that send the player flying if touched.  
+**Ground Slam:** The frog smashes the platform it lands on, shaking nearby surfaces.  
+**Unique Mechanics – The Fly**
+
+Flies can be knocked out of the air, picked up, and thrown.
+If a fly lands within the frog’s reach, it will attempt to eat it with its tongue.
+If multiple flies are stacked in an area, the frog will move toward that location. (TODO: Find a way to signal this to the player.)
+
+###Phase 3 – Volcanic Chaos
+Setting: The swamp has inexplicably turned into a volcanic pit, with pools of lava replacing the water.
+
+Boss Behavior:
+
+The frog, now desperate, leaps between remaining solid ground, with fewer safe zones.
+Avoiding its attacks becomes increasingly difficult due to unpredictable terrain shifts.
+Player Objective:
+
+Use precise timing and platforming to reach the frog while avoiding lava surges.
+Avoid the erupting lava bubbles, which explode in large areas.
+Boss Attacks (New Additions):
+
+**Lava Spit:** A burning projectile that lingers and ignites platforms.
+**Eruption Jump:** The frog creates a shockwave when landing, causing platforms to shift or sink.
+**Final Frenzy:** In the last moments of the fight, the frog leaps erratically, forcing rapid repositioning.
+
+
+##Unique Elements & Features
+Platforming focus: Each phase forces the player to adapt to changing movement challenges.
+Environmental progression: The setting escalates from a swamp to a boiling lake, then a volcanic battlefield.
+Strategic fly mechanics: The frog can be baited using flies, creating opportunities for player-controlled positioning.
+Persistent attacks: Each phase adds new attacks while retaining previous ones.
