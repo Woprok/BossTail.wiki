@@ -1,11 +1,11 @@
-#Boss Fight: The Abyssal Croaker (The Giant Frog)
-##Concept Summary
+#B oss Fight: The Abyssal Croaker (The Giant Frog)
+## Concept Summary
 A massive, unpredictable frog dominates a hazardous swamp, forcing the player to navigate unstable terrain while managing its erratic jumps, powerful tongue attacks, and environmental dangers. As the battle progresses, the swamp itself transforms into a boiling pit and eventually a volcanic nightmare, adding new movement and survival challenges.
 
 **Theme:** Frog, bubbles, fly, swamp, water
 
-##Phase Breakdown
-###Phase 1 – Awakening the Slumbering Giant
+## Phase Breakdown
+### Phase 1 – Awakening the Slumbering Giant
 **Setting:** A serene swamp with floating lily pads and sturdy stone platforms.  
 
 **Boss Behavior:**  
@@ -27,7 +27,7 @@ Lily pads float but can sink if stood on for too long or if damaged by the frog�
 
 
 
-###Phase 2 – The Boiling Swamp
+### Phase 2 – The Boiling Swamp
 **Setting:** The once-tranquil pond begins to boil, with bursts of superheated bubbles rising to the surface.  
 Water level is lowered, adding vertical challenges.
 
@@ -50,7 +50,7 @@ Flies can be knocked out of the air, picked up, and thrown.
 If a fly lands within the frog’s reach, it will attempt to eat it with its tongue.
 If multiple flies are stacked in an area, the frog will move toward that location. (TODO: Find a way to signal this to the player.)
 
-###Phase 3 – Volcanic Chaos
+### Phase 3 – Volcanic Chaos
 Setting: The swamp has inexplicably turned into a volcanic pit, with pools of lava replacing the water.
 
 Boss Behavior:
@@ -68,7 +68,7 @@ Boss Attacks (New Additions):
 **Final Frenzy:** In the last moments of the fight, the frog leaps erratically, forcing rapid repositioning.
 
 
-##Unique Elements & Features
+## Unique Elements & Features
 Platforming focus: Each phase forces the player to adapt to changing movement challenges.
 Environmental progression: The setting escalates from a swamp to a boiling lake, then a volcanic battlefield.
 Strategic fly mechanics: The frog can be baited using flies, creating opportunities for player-controlled positioning.
