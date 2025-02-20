@@ -9,7 +9,7 @@ The fight evolves across multiple phases, starting with fighting & platforming o
 ## Phase Breakdown  
 
 ### Phase 1 – Pursuit on the Plains  
-**Setting:**A high-speed train hurtling across open plains.    
+**Setting:** A high-speed train hurtling across open plains.    
 **Boss Behavior:** The snake coils around the train, striking at the player while moving between cars.  
 **Player Objective:** Navigate across train cars while avoiding the snake's lunges. Use environmental objects (e.g., explosive barrels, levers) to counteract its attacks.  
 **Unique Mechanics:**  
