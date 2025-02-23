@@ -46,3 +46,9 @@ Pebbles are collected by collect button or running over them.
 
 **Features:**
 Items can be picked up from the ground. Such as pebbles.
+
+# Phase 2 - 4 times more troubles
+Once the previous phase ends, dummy splits into 4 smaller dummies. Each in other part of arena.  
+Turning this into 1 v 4 fights.  
+Each dummy controls one aspect of the arena. The further away player is from the dummy more aggressively it attacks.  
+Once dummy is defeated, it's no longer attacking and it aspect is weaker. E.g. if the dummy summoned spikes, they are now smaller and less frequent.  
