@@ -19,11 +19,11 @@ Reach the frog by jumping across floating platforms.
 Deal damage while avoiding its first set of attacks.  
 **Boss Attacks:**  
 
-- **Spit Attack:** A glob of sticky liquid that slows movement.  
+- **Spit Attack:** A glob of sticky liquid that slows movement and deals damage.  
 - **Tongue Grab:** The frog attempts to snatch and throw the player away. The extended tongue remains vulnerable for a short window.  
 **Platform Mechanics:**  
 Stone platforms are stable and unbreakable.  
-Lily pads float but can sink if stood on for too long or if damaged by the frog’s attacks.  
+Lily pads float but can sink if stood on for too long or if damaged by the frog’s attacks or player damages them.  
 
 Environment:
 
@@ -79,3 +79,25 @@ Platforming focus: Each phase forces the player to adapt to changing movement ch
 Environmental progression: The setting escalates from a swamp to a boiling lake, then a volcanic battlefield.
 Strategic fly mechanics: The frog can be baited using flies, creating opportunities for player-controlled positioning.
 Persistent attacks: Each phase adds new attacks while retaining previous ones.
+
+
+## Boss Behavior
+1. Phase  
+Frog stays on his initial platform until hit.
+On hit he selects closest platform on the left or right and jumps to it.
+If player reaches him within X=10 seconds, he will jump again.  
+  
+Frog starts spitting on player after being hit first time in regular intervals (cd for spit attack is Y=5 seconds)  
+Frog starts using tongue to throw/push back player after being dropped to <=50% of HP. Frequency is as often as player reaches another platform closer to the boss.
+
+  
+2. Phase  
+
+Frog no longer waits for player to hit her. Frog jumps around the platforms in clockwise way. Each time frog leaves the platform it collapses in 1 second and crumbles. Platforms reappears after additional two platforms are destroyed.  
+Bubbles appear near player current platform, in such a way that they actively hinder the path to frog.
+Flys spawn on pods and fly around them. Spawned flys are ignored by the frog, unless they are very close to player. In which case the frog will actively try to hit player and then move to catch the fly.
+  
+  
+3. Phase  
+  
+  
