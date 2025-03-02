@@ -217,7 +217,7 @@ Defeat the Frog, before all platforms are destroyed or engulfed in flames.
 While player is on fire, gains 100% bonus to movement and takes damage overtime.  
 
 ### Layout
-![image](https://github.com/user-attachments/assets/799d76d4-3078-44cb-bfe3-b767c42bdeee)
+![p3](https://github.com/user-attachments/assets/41244ed3-a3a1-46f0-81be-caec6ec341d8)
 
 ### Phase Behavior
 Frog is continuously attacking player and running away from him.  
