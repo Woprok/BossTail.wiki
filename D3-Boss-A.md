@@ -117,118 +117,74 @@ Frog swims in 8 shape around the last 2 platforms visited. Occasionally stopping
 On HEAVY DAMAGE frog switches to the Grounded sub-phase. Thus it selects closest unoccupied stone platform and jumps on it.
 
 
+## Phase 2 – The Boiling Swamp
+### Transition
+Frog jumps into middle platform and smashes it, breaking it into multiple pieces. Landing on a new large lily pad with flowers. Player is forced on one of the 4 remaining platforms, if he was located in the middle.
 
+**Note:** Consider removing the middle platform from being targetable for frog, once it reaches 26% of HP in previous phase, so we don't have to deal with that at all, if we try to have seamless transition between phases.
 
+### Concept 
+The once-tranquil pond begins to boil, with bursts of superheated bubbles starts rising to the surface.  
+Water level is lowered, adding vertical challenges as stone platforms, broken stone platforms and lilies are now in different heights. Finally, Flys are now flying around the center.  
 
+### Challenges
+Frog is now in full aggression mode and actively tries to defeat player.  
+Player is introduced to vertical challenges as jumping now requires to account for difference in height of the platforms and lilies.  
 
+### Player Goals
+Player needs to continue fighting the frog, that is more aggressive. Additionally, new challenge in forms of flys is introduced.
 
+### Environment
+**Stone Platform** - Same as in previous phase.  
+**Stone Platform Shards** - Smaller stone platforms appearing around the middle. Each have multiple spikes around it.
+**Lily Pads** - Now comes in two different forms, one with spikes and one with flowers. Flower lilies have Flys flying around. Spike lilies have few spikes from different angles, forcing player to be careful, choosing from which direction to land on them.    
+**Large Lily Pad** - Large lily in the middle, surrounded by aggresive swarm of Flys that hunts player down, if he approaches any of the stone platform shards or the large lily.  
+**Superheated Bubbles** - Occasionally, group of bubbles emerges from the water. The frequency is tied to Frog HP. The less HP, more bubbles appear. Mechanically, they are same as Frog Bubble attack, only they are not targeting player, instead they surround the platform, player is currently at.  
 
+### Layout
 
+### Phase Behavior
+Frog is continuously attacking player and running away from him. Similiarly to the behavior of Sub-Phase 1 - Grounded.  
 
-
-# OLD slowly being rewritten
-
-
-# Boss Fight: The Abyssal Croaker (The Giant Frog)
-## Concept Summary
-A massive, unpredictable frog dominates a hazardous swamp, forcing the player to navigate unstable terrain while managing its erratic jumps, powerful tongue attacks, and environmental dangers. As the battle progresses, the swamp itself transforms into a boiling pit and eventually a volcanic nightmare, adding new movement and survival challenges.
-
-**Theme:** Frog, bubbles, fly, swamp, water
-
-## Phase Breakdown
-### Phase 1 – Awakening the Slumbering Giant
-**Setting:** A serene swamp with floating lily pads and sturdy stone platforms.  
+**End Conditions:** Frog healthbar is fully deplted.  
+**Mechanics:**  
+1. Ground Slam  
+**Description:** Frog slightly jumps to the air and slams on the platform.  
+**Requirements:** Always available if Frog is standing on a stone platform.  
+**Effects:** Each slam deals damage to all objects and player located on it. Additionaly, pernamently damages the platform. After being slammed 2 times, platform is destroyed. Destroyed platforms is split into multiple disjointed shards. When platform is destroyed player is launched into the air and frog immediately jumps to next stone platform.  
+If all stone platforms are destroyed, frog pernamently moves to middle lily pad platform.     
+**Frequency:** Every 5 - 10 seconds, if player is on same platform as the frog.
+2. Swarm of Flys  
+**Description:** Swarm of flys chases the player around.  
+**Requirements:** Player is located in the middle lily or surrounding stone shards.   
+**Effects:** Slowly drains player HP, if it reaches him.    
+**Frequency:** Always chases the player, if he is located in the area.  
+**Counter-Measures:** Swarm can be temporarily dispersed, if it's hit by one of the frog attacks or player throws 2-4 pebbles into it. Dispersed swarm regroups in 30 seconds.
+4. Spit Attack  
+**Changes:** None  
+4. Tongue Swipe & Push Attack  
+**Changes:** None  
+5. Tongue Grab & Throw   
+**Changes:** Comapred to Phase 1, in Phase 2 exclusively targets flys. Throw can happen, if a player is grabbed. If stone platforms are destroyed, throwing part is no logner eligible.  
+Finally, this attack can cause instant CRITICAL damage, if tongue hits spike.  
+See next part Feeding Time.
+6. Feeding Time  
+**Description:** This describes Frog behavior at any time it eats the Flys.  
+**Requirements:** Tongue Grab is launched at any group of 3+ stacked Flys on one place.  
+**Effect:** Frog keeps tongue exposed for up to 5 seconds, allowing player to harm frog. If player does not harm the frog, it will enter into sluggish mode, where it slows attack frequency. Sluggish mode ends once it takes damage.  
+While Frog is in sluggish mode, it can be climbed on. Enabling player to use more powerful strike against the Frog.
+**Frequency:** Based on player ability to stack the flys intentionally or unintentionally.  
+**Note:**  
+Idea behind Feeding time is to create a opportunity cost, either deal small instant damage, or be able to reach the frog.
+7. Fly  
+**Description:** Flys fly around and buzzes. Individual flys split off every 3-5 seconds from the swarm. Individual flys linger around for up to 10 seconds, then merge back into the swarm. Additionally, fly can also spawn around the any lilies.       
+**Requirements:** Phase 2 and 3.  
+**Effect:** None. On hit drops down and can be grabbed. Picked up fly can be thrown, similiarly to the pebble. Thrown fly is sticky and stucks to first object it hits.  
+**Frequency:** 3 - 6 individual flys should be present on the battlefield.  
 
 **Boss Behavior:**  
+Frog attacks the player with maximum frequency, while obeying the rules for each of his attacks.  
+When Frog chooses next platform, it prefers the platform on the right.  
+When Frog is forced away from platform, it will always destroy it.  
 
-The frog lazily rests in the middle of the pond.  
-Upon being disturbed, it becomes aggressive but remains somewhat sluggish.  
-Moves between solid platforms after being hit, randomly or in a set pattern.  
-**Player Objective:**  
-
-Reach the frog by jumping across floating platforms.  
-Deal damage while avoiding its first set of attacks.  
-**Boss Attacks:**  
-
-- **Spit Attack:** A glob of sticky liquid that slows movement and deals damage.  
-- **Tongue Grab:** The frog attempts to snatch and throw the player away. The extended tongue remains vulnerable for a short window.  
-**Platform Mechanics:**  
-Stone platforms are stable and unbreakable.  
-Lily pads float but can sink if stood on for too long or if damaged by the frog’s attacks or player damages them.  
-
-Environment:
-
-5 stones platform in X shape. Several lilies around in various distances from each other.  
-
-### Phase 2 – The Boiling Swamp
-**Setting:** The once-tranquil pond begins to boil, with bursts of superheated bubbles rising to the surface.  
-Water level is lowered, adding vertical challenges.
-
-**Boss Behavior:**  
-
-The frog now occupies a higher position, requiring vertical jumps.   
-It becomes more erratic, aggressively knocking the player back after each successful hit.   
-It actively moves towards clusters of flies if they are grouped together.   
-**Player Objective:**   
-
-Use bouncing bubbles and remaining platforms to reach the frog.  
-Avoid scalding bursts and plan jumps carefully.  
-**Boss Attacks (New Additions):**  
-
-**Bubble Burst:** Exploding steam pockets that send the player flying if touched.  
-**Ground Slam:** The frog smashes the platform it lands on, shaking nearby surfaces.  
-**Unique Mechanics – The Fly**
-
-Flies can be knocked out of the air, picked up, and thrown.
-If a fly lands within the frog’s reach, it will attempt to eat it with its tongue.
-If multiple flies are stacked in an area, the frog will move toward that location. (TODO: Find a way to signal this to the player.)
-
-Environment:  
-Spikes on the sides of platforms.  
-Lilies and stone platforms remains, additional platforms are revealed as the water level dropped
-
-### Phase 3 – Volcanic Chaos
-Setting: The swamp has inexplicably turned into a volcanic pit, with pools of lava replacing the water.
-
-Boss Behavior:
-
-The frog, now desperate, leaps between remaining solid ground, with fewer safe zones.
-Avoiding its attacks becomes increasingly difficult due to unpredictable terrain shifts.
-Player Objective:
-
-Use precise timing and platforming to reach the frog while avoiding lava surges.
-Avoid the erupting lava bubbles, which explode in large areas.
-Boss Attacks (New Additions):
-
-**Lava Spit:** A burning projectile that lingers and ignites platforms.
-**Eruption Jump:** The frog creates a shockwave when landing, causing platforms to shift or sink.
-**Final Frenzy:** In the last moments of the fight, the frog leaps erratically, forcing rapid repositioning.
-
-
-## Unique Elements & Features
-Platforming focus: Each phase forces the player to adapt to changing movement challenges.
-Environmental progression: The setting escalates from a swamp to a boiling lake, then a volcanic battlefield.
-Strategic fly mechanics: The frog can be baited using flies, creating opportunities for player-controlled positioning.
-Persistent attacks: Each phase adds new attacks while retaining previous ones.
-
-
-## Boss Behavior
-1. Phase  
-Frog stays on his initial platform until hit.
-On hit he selects closest platform on the left or right and jumps to it.
-If player reaches him within X=10 seconds, he will jump again.  
-  
-Frog starts spitting on player after being hit first time in regular intervals (cd for spit attack is Y=5 seconds)  
-Frog starts using tongue to throw/push back player after being dropped to <=50% of HP. Frequency is as often as player reaches another platform closer to the boss.
-
-  
-2. Phase  
-
-Frog no longer waits for player to hit her. Frog jumps around the platforms in clockwise way. Each time frog leaves the platform it collapses in 1 second and crumbles. Platforms reappears after additional two platforms are destroyed.  
-Bubbles appear near player current platform, in such a way that they actively hinder the path to frog.
-Flys spawn on pods and fly around them. Spawned flys are ignored by the frog, unless they are very close to player. In which case the frog will actively try to hit player and then move to catch the fly.
-  
-  
-3. Phase  
-  
   
