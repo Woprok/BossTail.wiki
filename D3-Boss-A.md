@@ -51,7 +51,7 @@ Player needs to avoid slowly increasting frequency of Frog attacks.
 **Boulders** - Large stone that appears on the platform when frog lands on it. 1 - 2 boulders appear, when frog lands on a platform. If they are present on a platform, when frog jumps on it, they are launched away. Boulders sink the Lily Pads platforms. If they drop on the Frog, while Frog is swimming, they deal massive damage to Frog.
 
 ### Layout
-TODO PASTE PICTURE (IT'S DONE IT JUST NEED TO BE PASTED, PING ME IF I FORGET TO ADD IT)
+![image](https://github.com/user-attachments/assets/40a20347-ea19-4111-ad09-d221aac6a4cd)
 
 ### Phase Behavior
 Frog switches between 2 sub-phases. In each subphase it has different behavior.
