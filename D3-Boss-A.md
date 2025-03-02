@@ -1,4 +1,4 @@
-#B oss Fight: The Abyssal Croaker (The Giant Frog)
+# Boss Fight: The Abyssal Croaker (The Giant Frog)
 ## Concept Summary
 A massive, unpredictable frog dominates a hazardous swamp, forcing the player to navigate unstable terrain while managing its erratic jumps, powerful tongue attacks, and environmental dangers. As the battle progresses, the swamp itself transforms into a boiling pit and eventually a volcanic nightmare, adding new movement and survival challenges.
 
