@@ -89,7 +89,31 @@ Each time frog takes massive damage, it switches to the other subphase.
 Frog is mostly reacting to player.
 Once HEAVY DAMAGE is triggered, the frog selects one of the three adjecent platforms and jumps to it. Immediately after landing jumps to the water. Triggering transition to the other sub-phase.
 
+### Sub-Phase - Swimming
+**Description:** Frog swims around the last two platforms it visited. Ideally in 8 shape.
+**End Conditions:** Either the frog get's tired of swimming or player forced it out of the water by dealing HEAVY DAMAGE.
+**Boss Mechanics:** 
+1. **Bubble** 
+**Description:** Frog opens mouth and launches bubble aim at the player. On contact player is send flying.      
+**Requirements:** Always available.  
+**Effect:**  On contact with player or any object the bubble explodes. Dealing damage to surrounding objects and player. Incluing launching them into air or pushing them slightly back.   
+**Frequency:** Approximately every ~4 seconds another attack is launched toward the player. 
 
+**Player Mechanics:**
+1. **Throw Pebble**
+**Description:** Player can throw small pebbles collected from the ground.
+
+2. **Push Boulder** 
+**Description:** Player can push boulder by running into it or hitting it. Boulder can be dropped on the Frog.
+
+**Boss Damage Taken:**
+Frog takes MINIMAL damage from the pebbles on hit.
+Frog takes CRITICAL damage from the boulders being dropped on it. This counts as HEAVY DAMAGE.
+
+**Boss Behavior:**
+Frog swims in 8 shape around the last 2 platforms visited. Occasionally stopping to launch bubble. In process exposes head to be hit by pebbles. Frog swims very close to platforms, so the boulders can be dropped on it.  
+
+On HEAVY DAMAGE frog switches to the Grounded sub-phase. Thus it selects closest unoccupied stone platform and jumps on it.
 
 
 
