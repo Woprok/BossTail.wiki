@@ -135,13 +135,14 @@ Player is introduced to vertical challenges as jumping now requires to account f
 Player needs to continue fighting the frog, that is more aggressive. Additionally, new challenge in forms of flys is introduced.
 
 ### Environment
-**Stone Platform** - Same as in previous phase.  
-**Stone Platform Shards** - Smaller stone platforms appearing around the middle. Each have multiple spikes around it.
-**Lily Pads** - Now comes in two different forms, one with spikes and one with flowers. Flower lilies have Flys flying around. Spike lilies have few spikes from different angles, forcing player to be careful, choosing from which direction to land on them.    
-**Large Lily Pad** - Large lily in the middle, surrounded by aggresive swarm of Flys that hunts player down, if he approaches any of the stone platform shards or the large lily.  
-**Superheated Bubbles** - Occasionally, group of bubbles emerges from the water. The frequency is tied to Frog HP. The less HP, more bubbles appear. Mechanically, they are same as Frog Bubble attack, only they are not targeting player, instead they surround the platform, player is currently at.  
+**Stone Platform** - Same as in previous phase.   
+**Stone Platform Shards** - Smaller stone platforms appearing around the middle. Each have multiple spikes around it.  
+**Lily Pads** - Now comes in two different forms, one with spikes and one with flowers. Flower lilies have Flys flying around. Spike lilies have few spikes from different angles, forcing player to be careful, choosing from which direction to land on them.     
+**Large Lily Pad** - Large lily in the middle, surrounded by aggresive swarm of Flys that hunts player down, if he approaches any of the stone platform shards or the large lily.    
+**Superheated Bubbles** - Occasionally, group of bubbles emerges from the water. The frequency is tied to Frog HP. The less HP, more bubbles appear. Mechanically, they are same as Frog Bubble attack, only they are not targeting player, instead they surround the platform, player is currently at.    
 
 ### Layout
+![image](https://github.com/user-attachments/assets/b1c50986-d296-42c6-8896-a7625f695bd9)
 
 ### Phase Behavior
 Frog is continuously attacking player and running away from him. Similiarly to the behavior of Sub-Phase 1 - Grounded.  
