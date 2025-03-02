@@ -19,9 +19,10 @@ Frog has a healthbar unique for each phase.
 Each phase ends when the Frog healthbar is fully depleted.
 
 **BOSS ROUGH DAMAGE TAKEN NUMBERS:**
-MINOR = 2.5% - 5%
-MAJOR = 10%
-CRITICAL = 20%
+MINIMAL = 1%  
+MINOR = 2.5% - 5%  
+MAJOR = 10%  
+CRITICAL = 20%  
 
 HEAVY DAMAGE = TRIGGERS SUB-PHASE TRANSITION
 
