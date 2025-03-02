@@ -90,9 +90,10 @@ Frog is mostly reacting to player.
 Once HEAVY DAMAGE is triggered, the frog selects one of the three adjecent platforms and jumps to it. Immediately after landing jumps to the water. Triggering transition to the other sub-phase.
 
 ### Sub-Phase - Swimming
-**Description:** Frog swims around the last two platforms it visited. Ideally in 8 shape.
-**End Conditions:** Either the frog get's tired of swimming or player forced it out of the water by dealing HEAVY DAMAGE.
-**Boss Mechanics:** 
+**Description:** Frog swims around the last two platforms it visited. Ideally in 8 shape.  
+**End Conditions:** Either the frog get's tired of swimming or player forced it out of the water by dealing HEAVY DAMAGE.  
+**Duration:** Approximately 4 laps (ideally 30 seconds of swimming) around the platforms.    
+**Boss Mechanics:**   
 1. **Bubble** 
 **Description:** Frog opens mouth and launches bubble aim at the player. On contact player is send flying.      
 **Requirements:** Always available.  
