@@ -18,7 +18,7 @@ Frog has 3 different phases. Each with unique environment changes and twists and
 Frog has a healthbar unique for each phase.
 Each phase ends when the Frog healthbar is fully depleted.
 
-**BOSS ROUGH DAMAGE TAKEN NUMBERS:**
+**BOSS ROUGH DAMAGE TAKEN NUMBERS:**  
 MINIMAL = 1%  
 MINOR = 2.5% - 5%  
 MAJOR = 10%  
