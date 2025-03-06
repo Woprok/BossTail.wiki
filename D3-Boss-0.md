@@ -59,7 +59,8 @@ Mostly reads: Think about the objective and follow it.
 
 ### Layout
 Player starts in a empty square arena with a dummy on opposite side.
-![d1](https://github.com/user-attachments/assets/f602872e-b399-409b-9af8-d00384f10d75)
+![d1](https://github.com/user-attachments/assets/d85d68d1-bd6b-41a3-a285-f2bdd470f069)
+
 
 ### Parts 
 
