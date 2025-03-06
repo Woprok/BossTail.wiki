@@ -154,5 +154,5 @@ RED dummy switches between chase and avoid mode (chase->avoid->chase->avoid).
 After a dummy is defeated, remaining dummies receive basic version of the defeated dummy attacks. Dummies original abilities receive additional boost on top of any boost received from damage. 
 
 
-Notes:
+**Notes:**  
 5. and 6. require reasonable spawn point decision mechanic. Simplest solution would be throw them on random point on circle that has center on old position of the dummy. The same circle could be casted from player and that would serve as all possible spawn points. The idea behind both is for player to be forced to pursue spawned objects. So we want them in reasonable distance from player. Distance is dependent on arena size.
