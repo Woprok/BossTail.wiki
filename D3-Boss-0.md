@@ -105,9 +105,12 @@ Large piles of rocks is located in the corner, asking for player to pick rock fr
 6. Illusions   
 **Description:** Dummy summons several copies. Randomly exchanging position with one of them. Player has to find the real one. All copies use same skills as the main dummy until discovered.    
 **Frequency:** Every 10 - 20 seconds from the last time it was discovered. Each 25%HP missing from the dummy, the cooldown is reduced.  
+7. Whirlwind  
+**Description:** Dummy rotates and pushes everything away, including other dummies. Dummy jumps upward and lands on freshly summoned small crate. On interrupt, dummy is stunned for 5 - 15 seconds.    
+**Frequency:** Every 5 - 20 seconds, after being hit.    
 
 **Phase Behavior:**  
-Dummy starts with 1., 2. and 3. mechanic/attack. At 60%, 40% and 20% introduces additional mechanic in order 4,5,6. 
+Dummy starts with 1., 2. and 3. mechanic/attack. At 60%, 40% and 20% introduces additional mechanic in order 4,5,6. At 80% it introduces the whirlwind.
 Attacks are used based on cooldowns. Finally, if player tries to stay for a longer time away from the dummy, it reduces cooldown from all ranges mechanics: 1. and 3. Thus player has to engage in melee.
 
 ## Phase 2 - Angry Dummy
@@ -118,7 +121,7 @@ The dummy is defeated and explodes into three dummies that drop in remaining 3 c
 
 ### Concept
 
-Player faces the 3 dummies, each with unique behavior. As player progresses the dummy merges back into single one, until it's defeated. With each dummy the abilities of the remaining dummies are strenghtened. Player can define his own challenge, by defeating dummies in specific order. Player defines, which ability will be the most powered up.
+Player faces the 3 dummies, each with unique behavior. As player progresses the dummy merges back into single one, until it's defeated. With each dummy the abilities of the remaining dummies are strengthened. Player can define his own challenge, by defeating dummies in specific order. Player defines, which ability will be the most powered up.
 
 ### Challenges
 
@@ -152,6 +155,8 @@ BLUE dummy actively avoids player as much as possible.
 RED dummy switches between chase and avoid mode (chase->avoid->chase->avoid).  
 
 After a dummy is defeated, remaining dummies receive basic version of the defeated dummy attacks. Dummies original abilities receive additional boost on top of any boost received from damage. 
+
+All dummies have whirlwind. Only one dummy can use whirlwind at a time. As long as at least 2 are alive, whirlwind dummy can't be interrupted, but the strength of push is weaker and duration is shorter.  
 
 
 **Notes:**  
