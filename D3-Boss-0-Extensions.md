@@ -29,6 +29,32 @@ Player starts at the place, where dummy was located in last phase. All elements 
 ![d2](https://github.com/user-attachments/assets/6cdab490-98d5-4128-b01b-1872cfb4ce79)
 RED and GREEN are closer to player, BLUE is on opposite side of player.
 
+### Mechanics
+3. Flying Sword  
+**Description:** Dummy throws a sword at players position. Sword rotates for some time on area, dealing continuos damage. Each second standing in the area player takes MINIMAL damage.     
+**Frequency:** Every 5 - 10 seconds, throws single sword. Each 25%HP missing from the dummy, additional sword is thrown. Duration is extended.  
+4. Mount on Rolling Boulder (Maybe only for 2nd phase)  
+**Description:** Boulder drops before the dummy and dummy jumps on a boulders. Moving several times in random direction, stopping only on hitting wall. Being hit by dummy deals CRITICAL DAMAGE.     
+**Frequency:** Every 10 - 20 seconds. Each 25%HP missing from the dummy, the cooldown is reduced.  
+5. Exploding Jumping  
+**Description:** Dummy summons several crates and jumps on them. Each time dummy lands on crate it explodes and pushes player toward the wall. Player takes MAJOR DAMAGE. Player has enough time to destroy the crate with melee attack. Dummy is immune to damage during this attack (Glows).    
+**Frequency:** Every 10 - 20 seconds. Each 25%HP missing from the dummy, the cooldown is reduced and amount of creates increased.   
+6. Illusions   
+**Description:** Dummy summons several copies. Randomly exchanging position with one of them. Player has to find the real one. All copies use same skills as the main dummy until discovered.      
+**Frequency:** Every 10 - 20 seconds from the last time it was discovered. Each 25%HP missing from the dummy, the cooldown is reduced.    
+7. Whirlwind  
+**Description:** Dummy rotates and pushes everything away, including other dummies. Dummy jumps upward and lands on freshly summoned small crate. On interrupt, dummy is stunned for 5 - 15 seconds.    
+**Frequency:** Every 10-20 seconds, after being hit.    
+
+### 2nd Phase Behavior Changes 
+Following changes should be applied to Phase 2 described in the default document.   
+
+This assumes 1. is Barrage, 2. is Great Slash.  
+Whirlwind is Extra. and does not count as attack.  
+
+Dummy starts with 1., 2. and 3. mechanic/attack. At 60%, 40% and 20% introduces additional mechanic in order 4,5,6. At 80% it introduces the whirlwind.
+Attacks are used based on cooldowns. Finally, if player tries to stay for a longer time away from the dummy, it reduces cooldown from all ranges mechanics: 1. and 3. Thus player has to engage in melee.
+
 ### Phase Behavior
 Each dummy has different color of decorations on them: RED, GREEN, BLUE.  
 Each dummy has two of 6 mechanics. Each cooldown is altered, to be much more frequent.   
