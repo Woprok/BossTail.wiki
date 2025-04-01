@@ -123,3 +123,4 @@ Enclosed triangular area with the dummy. Walls are filled with spikes.
 
 **Phase Behavior**  
 Dummy starts will all 3 moves. Each 5% of lost health cooldowns on all abilities are reduced. Barrage & Great Slash & Whirlwind -0.5s
+All 3 attacks are used as described above. Thus 1. & 2. are used on cooldown. 3. is triggered by taking damage.
