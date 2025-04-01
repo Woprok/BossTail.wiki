@@ -192,7 +192,7 @@ Frog attacks the player with maximum frequency, while obeying the rules for each
 When Frog chooses next platform, it prefers the platform on the right.  
 When Frog is forced away from platform, it will always destroy it.  
 
-## Phase 3 – Volcanic Chaos
+## Phase 3 – Volcanic Chaos (Extension Phase, This is not a part of MVP)
 ### Transition
 Large amount of bubbles appears, blocking vision, once it disappears the battleground is changed to volcanic area.
 Flys are transformed into Burning Flys. Frog appears more hellish and furious.
