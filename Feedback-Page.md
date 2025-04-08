@@ -1,4 +1,5 @@
 For testing we need 2nd phase to work without the 1st. I was getting error, when I started in SecondPhase.
+TODO: Make boss feel more like a boss, instead of just giant dummy that shoots
 
 ## Frog
 ### Size 
