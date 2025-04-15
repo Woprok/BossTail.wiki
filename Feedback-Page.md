@@ -21,6 +21,9 @@ This will clear acid from the platforms.
 TODO CONSIDER IF WE WANT TO CHANGE THIS BEHAVIOR
 _Large boulders are not spawned, when boulders were present on the platform. Old boulders are thrown away, thus new should spawn._
 
+### Swimming  
+swim phase takes too much time from the combat.
+
 ### Tongue Swipe & Grab
 Hard to determine at the moment as the lack of any attack indication make this hard.
 As the frog looks too passive at the moment we will enable both attacks sooner.
