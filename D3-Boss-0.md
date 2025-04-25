@@ -46,7 +46,7 @@ The large dummy dominates the other side of the arena, as player tries to approa
 
 ### Challenges
 
-Arena is split into 4 parts, each requiring player to learn aand master certain basics. Goal is to not explain, but guide player on right path. 
+Arena is split into 4 parts, each requiring player to learn and master certain basics. Goal is to not explain, but guide player on right path. 
 
 ### Player Goal
 
