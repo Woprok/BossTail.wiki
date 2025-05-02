@@ -37,4 +37,9 @@ List of problems:
 > Should be 10+ fly in spherical shape
 > They should surround player (we can disable collision and make the sphere larger, when close to player) and they should definitely not push player away.
 
-
+## Tutorial Boss
+* Core issue in tutorial flow is difficulty that's being tweaked.
+* Primary issue in understanding is around the Mini-Dummy, that has priority to be changed [Issue](https://github.com/Woprok/BossTail/issues/21)
+  - Issue is that the part of slash & throw is very hard to understand for player.
+* It's probably slightly bad to allow attack from start, but I prefer giving player full control and just telling him where and how to use it.
+  - This should leave some sense of agency and discovery to player, even if it feel stupid when tutorial explains to him something that he already found out.
