@@ -40,6 +40,9 @@ List of problems:
 ## Tutorial Boss
 * Core issue in tutorial flow is difficulty that's being tweaked.
 * Primary issue in understanding is around the Mini-Dummy, that has priority to be changed [Issue](https://github.com/Woprok/BossTail/issues/21)
-  - Issue is that the part of slash & throw is very hard to understand for player.
-* It's probably slightly bad to allow attack from start, but I prefer giving player full control and just telling him where and how to use it.
-  - This should leave some sense of agency and discovery to player, even if it feel stupid when tutorial explains to him something that he already found out.
+> Issue is that the part of slash & throw is very hard to understand for player. Mini-Dummy also makes it hard to understand how to go around it.
+* Tutorial Text are very bad
+> Current text needs to be improved
+* All actions available from start (This is note and should be ignored, we are not making changes here)
+> It's probably slightly bad to allow attack from start, but I prefer giving player full control and just telling him where and how to use it.
+> This should leave some sense of agency and discovery to player, even if it feel stupid when tutorial explains to him something that he already found out.
