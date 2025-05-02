@@ -1,9 +1,16 @@
 List of problems:
 
-* Frog Boss does not feel threatening due to size [Issue](https://github.com/Woprok/BossTail/issues/14)
+## Player
+* Double jump is not intended [Issue](https://github.com/Woprok/BossTail/issues/43)
+* Dash needs maximum travel distance.
+  - At the moment dash allows player to gain too much speed. Allowing him to dash to much, making it hard to predict where the dash will end. 
+  - Same problem noticed by player [Issue](https://github.com/Woprok/BossTail/issues/42)
+
+## Frog Boss
+* Frog does not feel threatening due to size [Issue](https://github.com/Woprok/BossTail/issues/14)
 > It's supposed to be a boss. Current size makes it look like mob.
 > Make it twice as big. It was intended to be able to hit different spots, current size does not align with that vision.
-* Frog Boss behaves like big dummy
+* Frog behaves like big dummy
 * Spit Acid  
 ![image](https://github.com/user-attachments/assets/ea1d3555-2c5b-492e-89eb-120fb78efde2)
 > Area is too small. Triple it.
@@ -13,30 +20,21 @@ List of problems:
 > Needs to stop for longer +- 3 seconds and continuously fire bubbles on the player.
 > Bubbles should be bigger and slightly slower.
 > This will clear acid from the platforms.
+* Swimming phase is too long
+> will be tweaked with parameters
+* Tongue Swipe & Grab
+> Lacked animations, with animations it's better
+> Still behaves strange
+> Frog needs to be more active
+> Needs to be tweaked to appear sooner: Tongue Swipe should be enabled at 75%
+> Needs to be tweaked to appear sooner: Tongue Grab should be enabled at 45%
+* Boulders and Swimming
+> It's too hard to hit the frog, this will be tweaked.
+> I am not sure if we fixed the boulders disappearing, so I need to double check that.
+* Missing Minion
+> Design is still pending as we need to iron out bugs first
+* Swarm of Flys
+> Should be 10+ fly in spherical shape
+> They should surround player (we can disable collision and make the sphere larger, when close to player) and they should definitely not push player away.
 
 
-### Transition to Swimming
-TODO CONSIDER IF WE WANT TO CHANGE THIS BEHAVIOR
-_Large boulders are not spawned, when boulders were present on the platform. Old boulders are thrown away, thus new should spawn._
-
-### Swimming  
-swim phase takes too much time from the combat.
-
-### Tongue Swipe & Grab
-Hard to determine at the moment as the lack of any attack indication make this hard.
-As the frog looks too passive at the moment we will enable both attacks sooner.
-Tongue Swipe should be enabled at 75%
-Tongue Grab should be enabled at 45%
-
-### Swarm of Flys
-Should be 10+ fly in spherical shape
-They should surround player (we can disable collision and make the sphere larger, when close to player) and they should definitely not push player away.
-
-## Player
-
-### Double Jump
-- REMOVE, We don't need double jump. Increase the jump distance.
-
-### Dash
-- Dash needs maximum travel distance.
-  - At the moment dash allows player to gain too much speed. Allowing him to dash to much, making it hard to predict where the dash will end.
