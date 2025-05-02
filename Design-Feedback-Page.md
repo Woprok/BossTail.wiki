@@ -5,4 +5,4 @@ I am going to use this page to quickly navigate between issues and also to be ea
 List of issues:
 * [Player Feedback April 2025](https://github.com/Woprok/BossTail/issues/42)
 * [Design Feedback April 2025](https://github.com/Woprok/BossTail/issues/50) (All points originally present here)
-* [Considered Extensions April 2025](https://github.com/Woprok/BossTail/issues/41)
+* [Considered Features & Tweaks](https://github.com/Woprok/BossTail/issues/41)
