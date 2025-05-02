@@ -4,7 +4,7 @@ List of problems:
 > It's supposed to be a boss. Current size makes it look like mob.
 > Make it twice as big. It was intended to be able to hit different spots, current size does not align with that vision.
 * Frog Boss behaves like big dummy
-* Spit Acid
+* Spit Acid  
 ![image](https://github.com/user-attachments/assets/ea1d3555-2c5b-492e-89eb-120fb78efde2)
 > Area is too small. Triple it.
 > On hit acid area needs to be created.
