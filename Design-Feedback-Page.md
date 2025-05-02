@@ -3,6 +3,6 @@ This serves as fallback to main issues that discussed feedback and gameplay or o
 I am going to use this page to quickly navigate between issues and also to be easily reference in future what was changed and why.
 
 List of issues:
-[Player Feedback April 2025](https://github.com/Woprok/BossTail/issues/42)
-[Design Feedback April 2025](https://github.com/Woprok/BossTail/issues/50) (Previously was here.)
-[Considered Extensions April 2025](https://github.com/Woprok/BossTail/issues/41)
+* [Player Feedback April 2025](https://github.com/Woprok/BossTail/issues/42)
+* [Design Feedback April 2025](https://github.com/Woprok/BossTail/issues/50) (Previously was here.)
+* [Considered Extensions April 2025](https://github.com/Woprok/BossTail/issues/41)
