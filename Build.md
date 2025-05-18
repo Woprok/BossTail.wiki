@@ -7,7 +7,7 @@ During the export you might encounter errors, in that case verify that you have 
 
 # Creating Release   
 1. Update version in `Godot->Project->Project Settings->Version  `  
-2. `GlobalInstance.gd->enable_debug` set to false (TODO make this by default happen on Release build)   
+2. `GlobalInstance.gd->enable_debug` set to false  
 3. Export Release   
 4. Upload to Git or/and any relevant site. 
 5. Set correct version tag in the repository.  
