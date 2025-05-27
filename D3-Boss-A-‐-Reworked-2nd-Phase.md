@@ -86,10 +86,10 @@ Slam is no longer restricted to just stone platforms. Slam can be used on middle
 ### Ground Slam, Bubbles and Platforms
 - Slam destroys the platform as is in current version.
 - From center we will throw bubbles on one of the inner (1-8) and one of the outer (9-20). Going clockwise or counter-clockwise infinitely.
-Frequency fast enough so it looks threatening (e.g. something like 1 per second ? might need to be tweaked to lower, larger value)
-![image](https://github.com/user-attachments/assets/ac9cc555-23c8-4ef1-8137-f5c3ae89882d)
-![image](https://github.com/user-attachments/assets/f70250fe-46d7-4260-88f1-9aca8bf17aba)
-
+Frequency fast enough so it looks threatening (e.g. something like 1 per second ? might need to be tweaked to lower, larger value)  
+![image](https://github.com/user-attachments/assets/ac9cc555-23c8-4ef1-8137-f5c3ae89882d)  
+![image](https://github.com/user-attachments/assets/f70250fe-46d7-4260-88f1-9aca8bf17aba)  
+ 
 - Superheated bubbles from this can injure the frog. Should deal reasonable amount of damage like 20% so it's rewarding if player manages to lure Frog into this.
 
 Summary of changes:
