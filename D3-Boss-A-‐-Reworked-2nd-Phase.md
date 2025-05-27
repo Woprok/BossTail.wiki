@@ -10,17 +10,19 @@
 For context this is current arena from top:
 ![image](https://github.com/user-attachments/assets/85ab2ec3-a89e-4451-ab3c-4358e0bdfea5)
 
-### Superheated Bubbles are mostly pointless
+#### Superheated Bubbles are mostly pointless
 `Superheated Bubbles - Occasionally, group of bubbles emerges from the water. The frequency is tied to Frog HP. The less HP, more bubbles appear. Mechanically, they are same as Frog Bubble attack, only they are not targeting player, instead they surround the platform, player is currently at.`
 
 This never comes to a play and just exists.
 
-### Ground Slam is too rare
+#### Ground Slam is too rare
 Frog does ground slam every 5 - 10 seconds, but as fight goes on, its clearly too little and platforms stays alive.
 
-### Fly are annoying and definitely not intuitive
+#### Fly are annoying and definitely not intuitive
 We saw it, even if we fixed the collision it would still be unintuitive to player.
 Additionally, we want to turn them into a minion that helps frog.
+
+#### Frog behaves too much like dummy
 
 ## Proposed Changes:
 Originally, this was meant to be just small tweaks. But I have decided to make it more effort to make it more fun and reasonable.
