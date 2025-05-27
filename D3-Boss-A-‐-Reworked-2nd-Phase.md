@@ -83,3 +83,14 @@ We need visual / gameplay clue for Frog eating and Frog luting to position
 - Swarm stacking occasionally one of the fly itself at platform ?
   - Frog will do feeding time on that platform
   - Suggesting that Fly can be dropped at some place and Frog will eat them
+
+
+### Frog & Fly
+- Frog will eat single Fly
+- Frog will extend tongue, if Fly is thrown at it
+- Frog will restore health each time it eats Fly
+- Frog will seek Fly to restore health after certain amount of damage taken
+
+
+### Frog reaction
+- Frog needs to react to taking damage in 2nd phase
