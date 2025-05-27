@@ -23,32 +23,88 @@ We saw it, even if we fixed the collision it would still be unintuitive to playe
 Additionally, we want to turn them into a minion that helps frog.
 
 ## Proposed Changes:
-Goal is to make simple changes that make it 
+Originally, this was meant to be just small tweaks. But I have decided to make it more effort to make it more fun and reasonable.
+Overall this should still be simple to implement. We are not adding new attacks or anything that would require too much art work.
+
+### Armored Frog
+#### Issue: Frog Durability
+#### Solution: We will use two sub-phases again
+Frog will switch between:
+- Normal State
+- Armored State (Ideally, we will paint it to look like covered by Ice or something)
+
+In normal state frog takes damage as is.
+In armored state frog has additional healthbar.
+
+Requires:
+- Second Material to change frog visual
+- Second Healthbar
+- Some code to support this.
+- In this state frog will prefer to eat fly over everything else
+- Transformation occurs at either specified event or 20-25% hp missing
+
+### Fly Eating
+#### Issue: Unintuitive and very useless
+#### Solution: Simplified to match player expectation
+Frog will now:
+- eat single fly
+- if fly is thrown at the frog it will eat it (or very close proximity), extend tongue and enter sluggish mode
+- frog will try to reach the place where fly was thrown, (frog might throw tongue in player direction)
+- Eating fly will restore 20% HP
+
+Fly Swarm
+- now act as unified entity with single health
+- on death drops throwable fly
+
+Fly (for consideration)
+- no longer drops pickable fly on death
+
+- Frog will eat single Fly
+- Frog will extend tongue, if Fly is thrown at it
+- Frog will restore health each time it eats Fly
+- Frog will seek Fly to restore health after certain amount of damage taken
+
+### Ground slams is too rare and it effect of breaking has no effect
+#### Issue: Frog is not as threatening as it should be
+#### Solution: Frog will be more aggressive with attacks
+
+Slam is no longer restricted to just stone platforms. Slam can be used on middle Lily platform.
+
+- Frog needs to be able to slam on the central lily pad
+- When Frog slams, the lily will sink into a water and slowly regain buoyancy
+- The sink lily pad will immediately drown a player
+- Frog remains on sink lily pad, it's big so it doesn't matter
+- Goal is to force player away from the Frog
+- Once frog takes enough damage it will sink the lily and transform to 2nd phase
+- Frog on central lily pad is much more aggressive, cooldown between attacks will be reduced. So it looks more like attack chaining from Frog side
+
+### Pathfinding Changes
+- Frog can move through all platforms, but can stay only on the large platforms (I think this is current behavior, just verify this)
 
 ### Ground Slam, Bubbles and Platforms
-Slam destroys the platform.
-From center we will throw bubbles on one of the inner (1-8) and one of the outer (9-20). Going clockwise or counter-clockwise infinitely.
+- Slam destroys the platform as is in current version.
+- From center we will throw bubbles on one of the inner (1-8) and one of the outer (9-20). Going clockwise or counter-clockwise infinitely.
 Frequency fast enough so it looks threatening (e.g. something like 1 per second ? might need to be tweaked to lower, larger value)
 ![image](https://github.com/user-attachments/assets/ac9cc555-23c8-4ef1-8137-f5c3ae89882d)
 ![image](https://github.com/user-attachments/assets/f70250fe-46d7-4260-88f1-9aca8bf17aba)
 
-Superheated bubbles from this can injure the frog. Should deal reasonable amount of damage like 20% so it's rewarding if player manages to lure Frog into this.
+- Superheated bubbles from this can injure the frog. Should deal reasonable amount of damage like 20% so it's rewarding if player manages to lure Frog into this.
 
 Summary of changes:
 - spawn object that spawns bubbles
 - object spawns 2 bubbles and throws them at specified location inner (1-8) and outer (9-20)
 - bubble deals damage to both player and frog for 20% of HP
+- frozen frog takes extra damage by the bubbles like 25-50% (will need to tweak based on difficulty) 
 
 ### Frog luring to positions
-Goal is to allow player to lure frog anywhere that kind of makes sense. 
-
-Frog can be lured only on stone platforms and stone platform shards. 
-Mechanic is same, player needs to stack few dead fly on the platform. (3 can stay, ideally make it exposed, so we can try it with different value)
+- Goal is to allow player to lure frog anywhere that kind of makes sense. 
+- Frog can be lured only on stone platforms and stone platform shards. 
+- Frog lured on spike platform, will take damage 10%
+- Mechanic is same, player needs to throw dead fly on the platform. Frog will after a while create a path and run through all fallen fly to collect them. 
+- Frog will not stay on small lilies. Instead frog will move to central lily after that.
 
 ![image](https://github.com/user-attachments/assets/e3960dc6-dab2-44cc-991c-e77cc4f9f52c)
 
-The whole use of tongue to eat is kind of wonky and I suggest to go away with it.
-Instead frog will just jump on a platform and consume all dead fly that overlap with the hitbox.
 
 ### Fly and Lily Pads
 - Fly spawns slowly overtime at Lily Pads (the one with flower)
@@ -56,27 +112,14 @@ Instead frog will just jump on a platform and consume all dead fly that overlap 
 - First Fly forms swarm
 - Additional Fly enlarges the swarm
 - Once Swarm has 10 members (make the number configurable ?) additional fly will not be spawned ?
-
-### Frog and Central Lily needs to work with Slam
-One of the main objectives is to make Frog more threatening
-- Frog needs to be able to slam on the central lily pad
-- When Frog slams, the lily will sink into a water and slowly regain buoyancy
-- The sink lily pad will immediately drown a player
-- Frog remains on sink lily pad, it's big so it doesn't matter
-- Goal is to force player away from the Frog
-- Frog on central lily pad is much more aggressive, so the attack frequency needs to be higher for tongue swipe. We might go as far as removing the cooldown.
-- Once frog takes enough damage it will sink the lily / or time based.
-
-### Frog healing
-- Frog will initiate feed time exclusively from central lily
-- Frog will target swarm
-- Frog will heal 20% HP
+- Swarm that has at least few members will drop fly on death
 
 ### Frog stunning / sluggish mode
-- TODO changes
+- Frog will be stunned after the Frozen phase is ended
+- Allowing player to lot of deal damage
 
 ### Environment Story / Hints
-We need visual / gameplay clue for Frog eating and Frog luting to position
+We need visual / gameplay clue for Frog eating and Frog luring to position
 
 - Lily pad with acid/stink spray that has no fly around it
   - Suggesting that Fly spawning can be disabled by striking the flower lily pad with Frog acid attack
@@ -84,13 +127,8 @@ We need visual / gameplay clue for Frog eating and Frog luting to position
   - Frog will do feeding time on that platform
   - Suggesting that Fly can be dropped at some place and Frog will eat them
 
-
-### Frog & Fly
-- Frog will eat single Fly
-- Frog will extend tongue, if Fly is thrown at it
-- Frog will restore health each time it eats Fly
-- Frog will seek Fly to restore health after certain amount of damage taken
-
-
-### Frog reaction
-- Frog needs to react to taking damage in 2nd phase
+### Frog reacts to damage
+#### Issue: Frog in current form does not react to damage
+#### Solution: Frog with subphase reacts to damage by changing
+- Fight is kind of like just doing dps check, and we don't have damage rotation to make it fun
+- Thus the sub-phase works as break to make it less of dps and more of use of environment and learing frog behavior
