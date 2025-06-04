@@ -77,7 +77,6 @@ Slam is no longer restricted to just stone platforms. Slam can be used on middle
 - The sink lily pad will immediately drown a player
 - Frog remains on sink lily pad, it's big so it doesn't matter
 - Goal is to force player away from the Frog
-- Once frog takes enough damage it will sink the lily and transform to 2nd phase
 - Frog on central lily pad is much more aggressive, cooldown between attacks will be reduced. So it looks more like attack chaining from Frog side
 
 ### Pathfinding Changes
@@ -98,6 +97,7 @@ Summary:
 - 2nd spawned bubble is aimed at outer circle (in order 9->10->...->20->9)
 - Bubble deals 20% damage to player and frog, no launching away, both just take damage
 - if Frog has special health, it will take more damage from this, additional 30% (total 50%)
+- On Frog breaking the stone platform, it will gain secondary health (it's prepared, so just set the current value to 100)
 
 ### Frog luring to positions
 - Goal is to allow player to lure frog anywhere that kind of makes sense. 
