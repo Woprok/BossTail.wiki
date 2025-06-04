@@ -92,11 +92,13 @@ Frequency fast enough so it looks threatening (e.g. something like 1 per second 
  
 - Superheated bubbles from this can injure the frog. Should deal reasonable amount of damage like 20% so it's rewarding if player manages to lure Frog into this.
 
-Summary of changes:
-- spawn object that spawns bubbles
-- object spawns 2 bubbles and throws them at specified location inner (1-8) and outer (9-20)
-- bubble deals damage to both player and frog for 20% of HP
-- frozen frog takes extra damage by the bubbles like 25-50% (will need to tweak based on difficulty) 
+Summary:
+- Large stone platform breaks into 4 smaller platforms + 1 additional bubble spawner
+- Bubble spawner spawns 2 bubbles every second
+- 1st spawned bubble is aimed at inner circle (in order 1->2->...->8->1)
+- 2nd spawned bubble is aimed at outer circle (in order 9->10->...->20->9)
+- Bubble deals 20% damage to player and frog, no launching away, both just take damage
+- if Frog has special health, it will take more damage from this, additional 30% (total 50%)
 
 ### Frog luring to positions
 - Goal is to allow player to lure frog anywhere that kind of makes sense. 
