@@ -97,7 +97,7 @@ Summary:
 - 2nd spawned bubble is aimed at outer circle (in order 9->10->...->20->9)
 - Bubble deals 20% damage to player and frog, no launching away, both just take damage
 - if Frog has special health, it will take more damage from this, additional 30% (total 50%)
-- On Frog breaking the stone platform, it will gain secondary health (it's prepared, so just set the current value to 100)
+- Once Frog breaks the stone platform. Frog will gain secondary health (it's prepared, so just set the current value to 100)
 
 ### Frog luring to positions
 - Goal is to allow player to lure frog anywhere that kind of makes sense. 
