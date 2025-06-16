@@ -12,6 +12,8 @@ During the export you might encounter errors, in that case verify that you have 
 4. Upload to Git or/and any relevant site. 
 5. Set correct version tag in the repository.  
 
+# How to get rid of DEBUG in name
+- When selecting export loccation, uncheck Export with Debug
 
 # Running a Build  
 
