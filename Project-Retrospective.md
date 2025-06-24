@@ -38,8 +38,8 @@ Including:
 * Team determined changes to the scope of the project.
 
 ### Final Phase  
-* **Updated Milestone 6 - Reaching Vertical Slice / Beta State**
+* **Updated Milestone 6 - Reaching Vertical Slice / Beta State**  
 The game reached first Beta state 26.05.2025. Team focused on polishing and bug fixing based on playtesting results.
 
-* **Updated Milestone 7 - Reaching Pre-Release State**
+* **Updated Milestone 7 - Reaching Pre-Release State**  
 The game reached pre-release Beta state 20.06.2025. Team started working on finishing & submitting the project.
