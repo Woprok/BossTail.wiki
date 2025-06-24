@@ -10,5 +10,6 @@
 ### [Design & Player Feedback](https://github.com/Woprok/BossTail/wiki/Design-&-Player-Feedback)
 
 ## Other
+* [Development Guidelines](https://github.com/Woprok/BossTail/wiki/Development-Guidelines)
 * [Attachments](https://github.com/Woprok/BossTail/wiki/Attachments)
 * [Retrospective](https://github.com/Woprok/BossTail/wiki/Project-Retrospective)
