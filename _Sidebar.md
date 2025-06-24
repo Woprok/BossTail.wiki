@@ -1,3 +1,3 @@
 # AAA
 # Design
-## [Design & Player Feedback](https://github.com/Woprok/BossTail/wiki/Design-&-Player-Feedback)
+### [Design & Player Feedback](https://github.com/Woprok/BossTail/wiki/Design-&-Player-Feedback)
