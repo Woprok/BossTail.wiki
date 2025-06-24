@@ -3,9 +3,9 @@ We aim to follow the official [Godot GDScript style guide](https://docs.godoteng
 In addition to the official guide, please adhere to the following team-specific practices:   
 
 ### 1. Typing & Code Clarity     
-Use explicit typing wherever possible (var health: int = 100 instead of var health = 100).  
+Use explicit typing wherever possible (var health: int = 100 instead of var health = 100). Explicit types make the code easier to read, refactor, and debug.     
 
-Avoid dynamic typing unless absolutely necessary — explicit types make the code easier to read, refactor, and debug.  
+Avoid dynamic typing unless absolutely necessary. 
 
 Write clear, descriptive variable, method, and class names that follow the chosen naming convention.  
 
