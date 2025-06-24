@@ -22,7 +22,7 @@ Keep the master branch always functional and stable.
 Do not commit broken or experimental code to master. Create feature branch and merge it once it's stable.  
 
 ### 4. General Practices
-Keep code modular — favor reusable components and scripts.
+Keep code modular - favor reusable components and scripts. Avoid duplicating large chunks of the code.
 
 Write comments when logic is complex or non-obvious, but avoid redundant comments.
 
