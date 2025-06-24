@@ -17,13 +17,16 @@ Programming and Art mostly matched the expected state.
 * Milestone 4 (February 2025)  
 Due to Design being delayed, both Programming and Art could no longer match expected timeline.       
 * Milestone 5 (March 2025)  
-Project encountered multiple issues, the result was that instead of reaching vertical slice. We have at best delivered tech demo.  
+Project encountered multiple issues, the result was that instead of reaching vertical slice, at best we had delivered a tech demo.  
 Design and Programming proved to be more time consuming and difficult than expected.  
-Additionally, team encountered various issues, including lack of communication and teamwork. Thus the progress was very slow and state of the game was hard to evaluate. Attempts at improving communication did not bring desired improvement.  
+Additionally, team encountered various issues, including lack of communication and teamwork.   
+Thus the progress was very slow and state of the game was hard to evaluate. Attempts at improving communication did not bring desired improvement.  
 
 ### Alpha - Beta Phase
 * Milestone 6 (April 2025)  
-Project completely missed timeline. Resulting in team being forced to face harsh reality. Meeting original deadline was no longer possible.  
+Project completely missed timeline.  
+Resulting in team being forced to face harsh reality.  
+Meeting original deadline was no longer possible.  
 
 
 
