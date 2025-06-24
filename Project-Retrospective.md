@@ -20,14 +20,24 @@ Due to Design being delayed, both Programming and Art could no longer match expe
 Project encountered multiple issues, the result was that instead of reaching vertical slice, at best we had delivered a tech demo.  
 Design and Programming proved to be more time consuming and difficult than expected.  
 Additionally, team encountered various issues, including lack of communication and teamwork.   
-Thus the progress was very slow and state of the game was hard to evaluate. Attempts at improving communication did not bring desired improvement.  
+Thus, the progress was very slow and state of the game was hard to evaluate. Attempts at improving communication did not bring desired improvement.  
 
 ### Alpha - Beta Phase
 * Milestone 6 (April 2025)  
-Project completely missed timeline.  
-Resulting in team being forced to face harsh reality.  
-Meeting original deadline was no longer possible.  
+Project completely missed timeline. Resulting in team being forced to face harsh reality as meeting the original deadline was no longer possible.  
+Team was given a time to figure out how to approach the situation and what's kind of measures will be taken.  
+
+#### Mid - Project Retrospective 13.04.2025
+All team members acknowledged issues and agreed upon a plan to solve them.  
+Including:  
+* Regular progress reports during the week (Monday & Friday).  
+* Regular meetings with Consultant (Tuesday/Wednesday), including short playtest session to gather feedback from Consultant.  
+* [Design & Project State](https://docs.google.com/document/d/1-N6u3CnZn_2eygdsVTBoF8463MoRw-GSmMBXXs8QOF0/edit?usp=sharing) was analyzed and discussed.  
+* Project would be managed more strictly. Project would be from this point on organized and tracked by GitHub features including Issues, Milestones, Projects. All issues would be properly assigned label and milestone to improve organization of the work. Finally, we have agreed upon weekly deliverables that would be tracked in the [Project](https://github.com/users/Woprok/projects/1).
+* Project Deadline was moved to end of June / start of July.
+
+### Final Phase  
+* Milestone 6 Delivery  
+The game reached first Beta state 26.05.2025
 
 
-
-### Final Phase
