@@ -15,6 +15,3 @@ Here you can find all available information about the project.
 
 ## Design (TODO MOVE OR REWORK)
 [Game Design Document](https://github.com/Woprok/BossTail/wiki/D-Game-Design)
-## Project Setup, Code, Tools... (TODO MOVE OR REWORK)
-* [Code Guidelines](https://github.com/Woprok/BossTail/wiki/Code-Guidelines)
-* [Tools & Software](https://github.com/Woprok/BossTail/wiki/Tools-and-Software)
