@@ -35,9 +35,11 @@ Including:
 * [Design & Project State](https://docs.google.com/document/d/1-N6u3CnZn_2eygdsVTBoF8463MoRw-GSmMBXXs8QOF0/edit?usp=sharing) was analyzed and discussed.  
 * Project would be managed more strictly. Project would be from this point on organized and tracked by GitHub features including Issues, Milestones, Projects. All issues would be properly assigned label and milestone to improve organization of the work. Finally, we have agreed upon weekly deliverables that would be tracked in the [Project](https://github.com/users/Woprok/projects/1).
 * Project Deadline was moved to end of June / start of July.
+* Team determined changes to the scope of the project.
 
 ### Final Phase  
-* Milestone 6 Delivery  
-The game reached first Beta state 26.05.2025
+* Milestone 6
+The game reached first Beta state 26.05.2025. Team focused on polishing and bug fixing based on playtesting results.
 
-
+* Milestone 7
+The game reached pre-release Beta state 20.06.2025. Team started working on finishing & submitting the project.
