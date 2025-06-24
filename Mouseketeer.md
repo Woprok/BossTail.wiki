@@ -1,4 +1,5 @@
-Welcome to the BossTail wiki!
+Mouseketeer Wiki (Project BossTail)
+
 
 ## Project Description
 [Game project description.pdf](https://github.com/user-attachments/files/18390391/Game.project.description.pdf)
