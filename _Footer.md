@@ -1,1 +1,1 @@
-[Home](https://github.com/Woprok/BossTail/wiki)
+[Back to Landing Page](https://github.com/Woprok/BossTail/wiki)
