@@ -8,9 +8,9 @@ Project started in October 2024 by assembling the team and starting the work on 
 Game Project Description was agreed upon in late December 2024 and submitted January 2025.  
 
 * **Milestone 1 (November 2024)**   
-_Deliverables matched specification. _  
+_Deliverables matched specification._  
 * **Milestone 2 (December 2024)**  
-_Design was not properly delivered. Programming was ahead of time.  _
+_Design was not properly delivered. Programming was ahead of time._
 * **Milestone 3 (January 2025)**  
 Design was not matching the expected state.  
 Programming and Art mostly matched the expected state.  
