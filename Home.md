@@ -1,5 +1,6 @@
-Mouseketeer Wiki (Project BossTail)
+### Welcome to Mouseketeer Wiki (Project BossTail)
 
+Here you can find all available information about the project. 
 
 ## Project Description
 [Game project description.pdf](https://github.com/user-attachments/files/18390391/Game.project.description.pdf)
