@@ -2,7 +2,7 @@ We aim to follow the official [Godot GDScript style guide](https://docs.godoteng
 
 In addition to the official guide, please adhere to the following team-specific practices:   
 
-1. Typing & Code Clarity     
+### 1. Typing & Code Clarity     
 Use explicit typing wherever possible (var health: int = 100 instead of var health = 100).  
 
 Avoid dynamic typing unless absolutely necessary — explicit types make the code easier to read, refactor, and debug.  
@@ -11,17 +11,17 @@ Write clear, descriptive variable, method, and class names that follow the chose
 
 If lost, try to at least match the style in edited scripts.  
 
-2. Expose Parameters   
+### 2. Expose Parameters   
 Expose parameters in the inspector using @export or export so designers can tweak values without modifying the code.  
 
 Whenever possible, make behaviors configurable through exported variables rather than hardcoding values.  
 
-3. Branching & Version Control
+### 3. Branching & Version Control
 Keep the master branch always functional and stable.
 
 Do not commit broken or experimental code to master.
 
-4. General Practices
+### 4. General Practices
 Keep code modular — favor reusable components and scripts.
 
 Write comments when logic is complex or non-obvious, but avoid redundant comments.
