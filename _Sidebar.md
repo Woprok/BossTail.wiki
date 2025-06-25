@@ -1,6 +1,4 @@
-# Wiki TOC
-
-## Documentation
+### Documentation
   
 * [Project](https://github.com/Woprok/BossTail/wiki/Project-Documentation)
 
@@ -11,6 +9,3 @@
 * [Design](https://github.com/Woprok/BossTail/wiki/Design-Documentation)
 
 * [User](https://github.com/Woprok/BossTail/wiki/User-Documentation)
-
-## Design
-### [Design & Player Feedback](https://github.com/Woprok/BossTail/wiki/Design-&-Player-Feedback)
