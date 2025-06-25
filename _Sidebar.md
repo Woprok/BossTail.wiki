@@ -12,7 +12,6 @@
 ## Other
 * [Wiki Guidelines](https://github.com/Woprok/BossTail/wiki/Wiki-Guidelines)
 * [Project Setup](https://github.com/Woprok/BossTail/wiki/Project-Setup)
-* [Development Guidelines](https://github.com/Woprok/BossTail/wiki/Development-Guidelines)
 * [Debugging](https://github.com/Woprok/BossTail/wiki/Debugging) 
 * [Build](https://github.com/Woprok/BossTail/wiki/Build)
 * [Attachments](https://github.com/Woprok/BossTail/wiki/Attachments)
