@@ -1,1 +1,27 @@
-# Design will be moved here
+# Game Design Document
+
+### Character & Systems:
+
+* **Character**
+  * [Character movement](https://github.com/Woprok/BossTail/wiki/Design-Character-Camera)  
+  * [Character camera](https://github.com/Woprok/BossTail/wiki/Design-Character-Movement)  
+* **Combat**
+  * [Combat Systems](https://github.com/Woprok/BossTail/wiki/Design-Combat)    
+* **User Interface**
+  * [HUD](https://github.com/Woprok/BossTail/wiki/Design-User-Interface-HUD)
+  * [Screens](https://github.com/Woprok/BossTail/wiki/Design-User-Interface-Screens)
+  * []
+
+
+### Levels
+* **Tutorial**
+  * [Tutorial](https://github.com/Woprok/BossTail/wiki/Design-Combat)  
+  * [The Angry Dummy](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy)  
+  * [The Angry Dummy Phase 3](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-3)  
+* **Croaker**
+  * [Tutorial](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker)  
+  * [Croaker Phase 2 Rework](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)  
+  * [Croaker Minions](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Minions)  
+  * [Tutorial](https://github.com/Woprok/BossTail/wiki/Design-Combat)  
+* **Snake**
+  * [The Snake](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Snake)
