@@ -1,5 +1,7 @@
 # Game Design Document
 
+## Pages
+
 ### Character & Systems:
 
 * **Character**
