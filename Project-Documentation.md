@@ -10,4 +10,10 @@ Weekly process is tracked by [BossTail Weekly Tasks Project](https://github.com/
 
 Each task is assigned [Milestone](https://github.com/Woprok/BossTail/milestones) and [Labels](https://github.com/Woprok/BossTail/labels).
 
+## Pages
 
+### Contribution
+* **General**
+  * [Project Setup & Overview](https://github.com/Woprok/BossTail/wiki/Project-Setup)
+  * [Building Project](https://github.com/Woprok/BossTail/wiki/Project-Build)
+  * [Development Guidelines](https://github.com/Woprok/BossTail/wiki/Project-Development-Guidelines)  
