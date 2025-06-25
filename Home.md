@@ -10,6 +10,3 @@ General information are all under Project Documentation.
 * [Art](https://github.com/Woprok/BossTail/wiki/Art-Documentation)
 * [Design](https://github.com/Woprok/BossTail/wiki/Design-Documentation)
 * [User](https://github.com/Woprok/BossTail/wiki/User-Documentation)
-
-## Design (TODO MOVE OR REWORK)
-[Game Design Document](https://github.com/Woprok/BossTail/wiki/D-Game-Design)
