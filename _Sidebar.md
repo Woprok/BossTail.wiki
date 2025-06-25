@@ -1,4 +1,4 @@
-### TOC
+### Table of Content
 
 * [Project](https://github.com/Woprok/BossTail/wiki/Project-Documentation)
 
