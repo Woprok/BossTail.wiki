@@ -27,3 +27,7 @@
   * [Croaker Minions](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Minions)  
 * **Snake**
   * [The Snake](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Snake)
+
+
+### Feedback  
+  * [Player Feedback Collection](https://github.com/Woprok/BossTail/wiki/Design-Player-Feedback)
