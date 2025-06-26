@@ -12,7 +12,10 @@ If you implement additional debug features, document them briefly here to keep t
 ### How to Add New Levels for Debug / Testing
 To add a new level (for debug or otherwise):
 1. Open `GameInstance.gd`
-2. Add a new entry to the `GameLevels` enum `enum GameLevels { ..., YOUR_LEVEL_NAME }`
-3. Add a corresponding entry to the `Levels` dictionary: `Levels[GameLevels.YOUR_LEVEL_NAME] = "res://scenes/levels/your_level.tscn"`
+2. Add a new entry to the `GameLevels` enum:   
+`enum GameLevels { ..., YOUR_LEVEL_NAME }`
+3. Add a corresponding entry to the `Levels` dictionary:   
+`Levels[GameLevels.YOUR_LEVEL_NAME] = "res://scenes/levels/your_level.tscn"`
 4. Open `LevelScreen.tscn`
-5. Add a new button for selecting the level and add callback that calls `GameInstance.TravelToLevel(GameInstance.GameLevels.YOUR_LEVEL_NAME)`
+5. Add a new button for selecting the level and add callback that calls:  
+`GameInstance.TravelToLevel(GameInstance.GameLevels.YOUR_LEVEL_NAME)`
