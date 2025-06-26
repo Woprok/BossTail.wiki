@@ -1,6 +1,8 @@
 ## Welcome to Mouseketeer Wiki (Project BossTail)
 
-This wiki contains all the available information about Mouseketeer, also known as Project BossTail. In the documentation you can find everything from project notes, game design document to programming documentation.
+This wiki contains all the available information about Mouseketeer, also known as Project BossTail. 
+
+In the documentation you can find everything from project notes, game design document to programming documentation.
 
 ## Documentation
 
