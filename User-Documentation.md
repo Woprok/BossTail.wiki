@@ -23,7 +23,7 @@ Start by playing the tutorial. Once you complete it, you can select **Continue**
 ### Settings
 ![image](https://github.com/user-attachments/assets/f88d352d-bdf2-40aa-b239-e13304086e32)
 * Back - Leaves the screen without applying changes
-  - __Note: Fullscreen settings are applied immediately and will not revert.__
+  - _Note: Fullscreen settings are applied immediately and will not revert._
 * Reset - Restores all settings to default and saves them
 * Save - Saves and applies any changes
 
