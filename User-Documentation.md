@@ -10,7 +10,7 @@ No installation is needed. Extract the game to desired location.
 Run **Mouseketeer.exe**
 
 ## Gameplay Instructions
-### Screens
+### Menu Screens
 ![image](https://github.com/user-attachments/assets/836fd1e2-4e65-4d37-9ac1-bfac4b7c07a7)
 * Play - Moves you to selecting the level to play.  
 * Settings - Enables you to modify various options, including
@@ -22,7 +22,24 @@ Run **Mouseketeer.exe**
 * Reset - resets everything to default and saves it
 * Save - saves and applies changes 
   
-you can customize various options here, including mouse sensitivity and keybinds to fit your preferences  
+![image](https://github.com/user-attachments/assets/6a676580-b9f6-4c60-96c0-0a71c6136083)
+* Tutorial - introduction to the game and first boss fight
+* Croaker - second boss fight
+
+### HUD
+![image](https://github.com/user-attachments/assets/e26822ad-c68c-4893-be18-b86ca4a91918)
+* Top - Boss Health Bar - Shows current health of the level boss.
+  - Bosses can have additional health bar. In that case it will appear under the Boss Health Bar, if conditions are met.
+* Bottom Left - Player Health Bar
+* Bottom Right - Player Abilities - Order from left to right: Melee Attack/Stab, Ranged Attack/Throw, Dash, Jump
+* Right Middle - Tutorial Hints - Various pointer and helpers to teach player about the game mechanics.
+
+## Remaining Screens
+* You may encounter additional screens:  
+  - Pause Screen - invoked by pause or game loses focus during the level.
+  - Victory Screen - finishing level or defeating the boss.
+  - Defeat Screen - dying to environment or boss.
+  - Credits Screen - choosing to look into credits. Thank you for curiosity :)  
 
 ## Troubleshooting
 If you encounter any problem:  
