@@ -10,10 +10,21 @@ No installation is needed. Extract the game to desired location.
 Run **Mouseketeer.exe**
 
 ## Gameplay Instructions
-- Play   
-allows you to select level. It's advised to start by playing the Tutorial  
-- Settings   
+### Screens
+![image](https://github.com/user-attachments/assets/836fd1e2-4e65-4d37-9ac1-bfac4b7c07a7)
+* Play - Moves you to selecting the level to play.  
+* Settings - Enables you to modify various options, including
+* Credits - List of people that worked or participated on this project.
+* Quit - Exits the game.
+
+  
 you can customize various options here, including mouse sensitivity and keybinds to fit your preferences  
+
+## Troubleshooting
+If you encounter any problem:  
+- create issue at issue tracker [https://github.com/Woprok/BossTail/issues](https://github.com/Woprok/BossTail/issues)   
+or
+- ask for help at forum [https://github.com/Woprok/BossTail/discussions](https://github.com/Woprok/BossTail/discussions)  
 
 ## Gameplay Tips
 <details>
@@ -34,4 +45,3 @@ you can customize various options here, including mouse sensitivity and keybinds
 
 - In Second Phase, utilize the fly to lure frog into a hostile environment. 
 
-# Troubleshooting
