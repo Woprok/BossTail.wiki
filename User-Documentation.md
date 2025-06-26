@@ -55,7 +55,7 @@ or
 
 ### Logs
 - If you encounter crash, you should attach logs to the crash report on the issue tracker.  
-Logs are located `C:\Users\YOUR_USERNAME\AppData\Roaming\Mouseketeer`
+Logs are located `C:\Users\YOUR_USERNAME\AppData\Roaming\Mouseketeer\logs`
 
 ## Gameplay Tips
 <details>
