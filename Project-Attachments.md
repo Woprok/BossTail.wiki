@@ -1,7 +1,8 @@
 This page serves as a backup location for all shared documents and files related to **Mouseketeer** (Project BossTail).
 
 ## Links
-* [itch.io page](https://woprok.itch.io/mouseketeer)
+* [itch.io page](https://woprok.itch.io/mouseketeer)  
+Public game page for builds and releases
 
 ## Attachments  
 * Game Project Description [DOCX](https://github.com/user-attachments/files/20889076/Game.project.description.read-only.docx) , [LINK](https://docs.google.com/document/d/1BiUYjhpmCBKlqXyB_ocXo2sI9-zmp5TXThWimw_OJLM/edit?usp=sharing)   
