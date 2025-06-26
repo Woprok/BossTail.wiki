@@ -13,7 +13,7 @@ Both fields require only the path to the executable of the respective tool.
 2. Set `GlobalInstance.gd->enable_debug` to `false`  
 3. Export the **Release** version
    - (Release Only) When choosing the export location, uncheck the option “Export With Debug”. If checked the title of the game will contain '(DEBUG)'.     
-4. Upload to GitHub. 
+4. Upload to [GitHub Releases](https://github.com/Woprok/BossTail/releases). 
 5. Set correct version tag in the repository.  
 6. (Release Only) Upload to [itch.io page](https://woprok.itch.io/mouseketeer)
 
