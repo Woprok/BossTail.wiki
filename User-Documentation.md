@@ -17,7 +17,7 @@ Run **Mouseketeer.exe**
 * Credits - List of people that worked or participated on this project.
 * Quit - Exits the game.
 
-![image](https://github.com/user-attachments/assets/5b63a2dc-909a-401e-9894-b1e470b33032)
+![image](https://github.com/user-attachments/assets/f88d352d-bdf2-40aa-b239-e13304086e32)
 * Back - leaves without applying any changes. __(Full Screen is exempted from this and will not revert.)__
 * Reset - resets everything to default and saves it
 * Save - saves and applies changes 
