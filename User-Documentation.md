@@ -45,13 +45,17 @@ You may encounter additional screens:
 - Pause Screen - Triggered by pressing pause or if the game window loses focus during a level
 - Victory Screen - Appears after completing a level or defeating a boss
 - Defeat Screen - Appears when the player dies due to the environment or boss
-- Credits Screen - Displays the credits; thank you for your curiosity! :)  
+- Credits Screen - Displays the credits. Thank you for your curiosity! :)  
 
 ## Troubleshooting
 If you encounter any issues:  
 - Submit a report on the issue tracker [https://github.com/Woprok/BossTail/issues](https://github.com/Woprok/BossTail/issues)   
 or
 - Ask for help on the discussion forum [https://github.com/Woprok/BossTail/discussions](https://github.com/Woprok/BossTail/discussions)  
+
+### Logs
+- If you encounter crash, you should attach logs to the crash report on the issue tracker.  
+Logs are located `C:\Users\YOUR_USERNAME\AppData\Roaming\Mouseketeer`
 
 ## Gameplay Tips
 <details>
@@ -63,6 +67,6 @@ or
   - During the fight with **The Angry Dummy**, you can collect additional pebbles by dodging the **Boulder Barrage** and picking them up from the ground.
 * Croaker
   - 1st Phase: Force the **Croaker** out of the water by either hitting it three times with pebbles or rolling a boulder onto it.
-  - 2nd Phase: Fly can be killed and picked up. Use the fly to lure **Croaker** into dangerous terrain. Both spikes and bubbles deal bonus damage to **Croaker**.
+  - 2nd Phase: Flies can be killed and picked up. Use the fly to lure **Croaker** into dangerous terrain. Both spikes and bubbles deal bonus damage to **Croaker**.
 </details>
 
