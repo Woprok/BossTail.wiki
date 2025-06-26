@@ -9,10 +9,11 @@ Download latest build
 ## List all tools, software, etc. required to run and develop the project
 
 ### Project Management
-- Github
+- GitHub
 
 ### Code & Run
 - Godot 4.4.1
-- Git & Github
+- Git
 
 ### Art
+- Blend
