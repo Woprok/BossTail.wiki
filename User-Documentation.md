@@ -62,7 +62,7 @@ or
   - Read the instructions as they appear; they explain each part of the level progressively.
   - During the fight with **The Angry Dummy**, you can collect additional pebbles by dodging the **Boulder Barrage** and picking them up from the ground.
 * Croaker
-  - 1st Phase: Force the frog out of the water by either hitting it three times with pebbles or rolling a boulder onto it.
+  - 1st Phase: Force the **Croaker** out of the water by either hitting it three times with pebbles or rolling a boulder onto it.
   - 2nd Phase: Fly can be killed and picked up. Use the fly to lure **Croaker** into dangerous terrain. Both spikes and bubbles deal bonus damage to **Croaker**.
 </details>
 
