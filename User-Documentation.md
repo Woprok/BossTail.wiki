@@ -4,7 +4,7 @@ You can download the latest build either at:
 - On GitHub page for the project [https://github.com/Woprok/BossTail/releases](https://github.com/Woprok/BossTail/releases)
 
 ## Installation
-No installation is needed. Extract the game to desired location.
+No installation is needed. Right click on the downloaded file and choose extract all to desired location.
 
 ## Running the Game
 Run **Mouseketeer.exe**
