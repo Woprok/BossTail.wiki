@@ -1,21 +1,21 @@
 # Wiki
 
 ## Wiki Structure
-Wiki is split between 5 major categories:  
-- Project    
-Pages related to organization, management and contribution.  
-- Design  
-All pages under this category form Game Design Document.   
-- Art  
-Overview of the art part of the project.
-- Programming   
-Overview of the code part of the project.
-- User  
-Simple guide for users.
+The wiki is organized into five main categories:
+- [Project](https://github.com/Woprok/BossTail/wiki/Project-Documentation)    
+Pages related to organization, management, and contributing to the project.
+- [Design](https://github.com/Woprok/BossTail/wiki/Design-Documentation)  
+Contains the Game Design Document (GDD) and all design-related pages.  
+- [Art](https://github.com/Woprok/BossTail/wiki/Art-Documentation)  
+Covers the visual side of the project, including assets and style direction.
+- [Programming](https://github.com/Woprok/BossTail/wiki/Programming-Documentation)   
+Technical documentation related to code, systems, and architecture.
+- [User](https://github.com/Woprok/BossTail/wiki/User-Documentation)  
+A simple guide for players and testers.
 
-## Extending Wiki
-**Rules:**  
-- Try to keep the wiki consistent and use existing structure.  
-- New pages should be prefixed by category (e.g. Project, Design, Art, Programming, User) and added to respective documentation page.  
-- If there is need to extend or update the structure of the wiki. Ensure that changes are reflected to all pages.  
+## Extending the Wiki
+**Guidelines:**  
+- Keep the wiki structure consistent and use existing categories whenever possible.
+- New pages should be prefixed with their category (e.g. _Project_, _Design_, etc.) and linked from the appropriate documentation page.  
+- If you need to update or expand the structure, make sure changes are reflected across all relevant pages to keep things in sync. 
  
