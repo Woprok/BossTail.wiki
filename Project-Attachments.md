@@ -3,3 +3,4 @@ If possible, this included file directly to avoid links being broken.
 
 Attachments:  
 * [Game Project Description, DOCX](https://github.com/user-attachments/files/20889076/Game.project.description.read-only.docx)
+* [Game project Delivery, DOCX](https://github.com/user-attachments/files/20921622/S02.Software.project.delivery.read-only.docx)
