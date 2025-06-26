@@ -7,8 +7,9 @@ When `enable_debug` is set to `true`, the following debug features become availa
 - Debug hotkeys are enabled
 
 ### Adding New Debug Functionality
-If you implement additional debug features, document them briefly here to keep this section up to date.  
 Ensure that all new debug features are enabled/disabled by `enable_debug`  
+
+If you implement additional debug features, document them briefly here to keep this section up to date.  
 
 ### How to Add New Levels for Debug / Testing
 To add a new level (for debug or otherwise):
