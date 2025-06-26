@@ -1,5 +1,5 @@
 ## Debug Configuration
-The project includes a simple debug mode toggle found in the `GameInstance` script:
+The project includes a simple debug mode toggle found in the `GameInstance` script:  
 `@export var enable_debug: bool = true`  
 
 When `enable_debug` is set to `true`, the following debug features become available:
