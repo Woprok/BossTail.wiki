@@ -10,18 +10,23 @@ No installation is needed. Extract the game to desired location.
 Run **Mouseketeer.exe**
 
 ## Gameplay Instructions
-### Menu Screens
+Start by playing the tutorial. Once you finish tutorial you can select continue to go to next level in order.    
+
+## Screens
+### Menu
 ![image](https://github.com/user-attachments/assets/836fd1e2-4e65-4d37-9ac1-bfac4b7c07a7)
 * Play - Moves you to selecting the level to play.  
 * Settings - Enables you to modify various options, including
 * Credits - List of people that worked or participated on this project.
 * Quit - Exits the game.
 
+### Settings
 ![image](https://github.com/user-attachments/assets/f88d352d-bdf2-40aa-b239-e13304086e32)
 * Back - leaves without applying any changes. __(Full Screen is exempted from this and will not revert.)__
 * Reset - resets everything to default and saves it
 * Save - saves and applies changes 
-  
+
+### Level Selection  
 ![image](https://github.com/user-attachments/assets/6a676580-b9f6-4c60-96c0-0a71c6136083)
 * Tutorial - introduction to the game and first boss fight
 * Croaker - second boss fight
@@ -51,18 +56,12 @@ or
 <details>
   <summary>Spoiler warning</summary>
   
-  Spoiler text. Note that it's important to have a space after the summary tag. You should be able to write any markdown you want inside the `<details>` tag... just make sure you close `<details>` afterward.
-  
-  ```javascript
-  console.log("I'm a code block!");
-  ```
-  
+### Levels
+* Tutorial  
+  - Read instructions, they explain level as you progress through it. 
+  - During the fight against The Angry Dummy, you can gain more pebbles by dodging the Boulder Barrage and collecting pebbles from the ground.
+* Croaker
+  - In First Phase, you can force Frog out of the water either by hitting it 3 times with pebbles or rolling boulder on it.
+  - In Second Phase, utilize the fly to lure Croaker into a hostile environment. Both Spikes and Bubbles deal additional damage to the Croaker.
 </details>
-## Levels
-### Tutorial  
-- Read instructions, they explain level as you progress through it.  
-### Croaker
-- In First Phase, you can force Frog out of the water
-
-- In Second Phase, utilize the fly to lure frog into a hostile environment. 
 
