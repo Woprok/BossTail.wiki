@@ -1,4 +1,8 @@
 # Download
+You can download the latest build either at:  
+- On itch.io page for the game [https://woprok.itch.io/mouseketeer](https://woprok.itch.io/mouseketeer)
+
+
 
 # Installation
 Extract
