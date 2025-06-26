@@ -49,5 +49,5 @@ The goal was to create a fully playable version that is fun to play.
 The game reached a pre-release Beta state on 20.06.2025.  
 The team began finalizing and preparing the project for submission.  
 
-* **New Milestone 8**   
+* **New Milestone 8 + Release & Submission**   
 Final release and official project submission.   
