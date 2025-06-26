@@ -15,7 +15,7 @@ The project should run fine on any modern hardware.
 List of tools & software used to develop the project. You can use any compatible tool. This is mostly for inspiration. 
 
 ### Project Management
-* GitHub - for version control, issues, milestones, and project tracking
+* **GitHub** - for version control, issues, milestones, and project tracking
 
 ### Code & Run
 * [Godot](https://godotengine.org/) 4.4.1 - game engine
