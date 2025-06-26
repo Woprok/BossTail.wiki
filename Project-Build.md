@@ -20,3 +20,5 @@ During the export you might encounter errors, in that case verify that you have 
 Based on latest project and export configs. All local data should be at:  
 `C:\Users\USER_NAME\AppData\Roaming\Mouseketeer`  
 Notable you can find saved user data and logs there, which might help with debugging.  
+## Logs
+Additional info about logs can also be found in [user documentation](https://github.com/Woprok/BossTail/wiki/User-Documentation#logs)
