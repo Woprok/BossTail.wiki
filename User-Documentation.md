@@ -1,14 +1,13 @@
 # Download
 You can download the latest build either at:  
-- [On itch.io page for the game https://woprok.itch.io/mouseketeer](https://woprok.itch.io/mouseketeer)
-
-
+- On itch.io page for the game [https://woprok.itch.io/mouseketeer](https://woprok.itch.io/mouseketeer)
+- On GitHub page for the project [https://github.com/Woprok/BossTail/releases](https://github.com/Woprok/BossTail/releases)
 
 # Installation
-Extract
+No installation is needed. Extract the game to desired location.
 
 # Running the Game
-Run .exe
+Run Mouseketeer.exe
 
 # Gameplay Instructions
 - Play   
