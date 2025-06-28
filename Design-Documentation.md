@@ -23,6 +23,7 @@
   * [The Angry Dummy Phase 2](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-2)  
 * **Croaker**
   * [Croaker](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker)  
+  * [Croaker Phase 1](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-1)
   * [Croaker Phase 2](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)
   * [Croaker Phase 2 Rework](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)  
   * [Croaker Phase 3](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-3)
