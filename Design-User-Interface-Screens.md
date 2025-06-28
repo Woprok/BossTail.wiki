@@ -1,45 +1,57 @@
 # User Interface
-UI represents first point of interaction between the player and game.  
+The UI is the first point of interaction between the player and the game. It should be intuitive, responsive, and align with the overall visual style of the project.
 
 ### Goals
-UI does not need to reinvent the wheel. We want simple UI that players are expecting.  
+The UI does not aim to reinvent the wheel.  
+Instead, it follows established conventions to ensure the experience is smooth and familiar for players.  
 
 ### Visuals
-Color scheme for the UI follows the character design. As seen on all screens, the main colors are Green and White. Supplementary colors are Gray, Black, Red and Blue.
+The UI color scheme is consistent with the main character design.  
+
+- Primary colors: Green and White  
+- Secondary colors: Gray, Black, Red, Blue  
+
+These colors are used across all screens to reinforce the visual identity of the game.  
 
 ## Screens
 
 ### Menu
 ![image](https://github.com/user-attachments/assets/1a97fca2-5b4d-4a4a-b105-47daea652785)
-- Initial screen
-- Allows player to navigate to most important screens Play -> Level Selection and Settings -> Configuring / Customizing controls
-- Menu has Mouseketeer in the background, to immediately show the main character of the game.
+- Initial screen when the game starts
+- Allows navigation to key areas:
+   - Play → Level Selection
+   - Settings → Customize controls and preferences
+- Features the Mouseketeer in the background to establish the main character visually
 
 ### Level
 ![image](https://github.com/user-attachments/assets/9d4b5275-5424-4290-b2ec-a0443b84f62a)
-- Each level is a button
-- All levels have tooltip on hover
-- Player can return back to Menu
+- Each level is represented by a button
+- Tooltips with Level description are shown when hovering over a level button
+- Player can return to the main menu
 
 ### Settings
 ![image](https://github.com/user-attachments/assets/d50337bf-1404-4fa0-b854-e53f01d403f2)
 ![image](https://github.com/user-attachments/assets/61b5dc28-b8c3-4c74-b2a0-2b680fa6245c)
-- Allows player to customize experience: Full Screen, Audio Volume, Mouse Sensitivity and Keybinds
-- Keybinds allow player to change controls, these control changes are then required to be propagated to the game, including input prompts.
-- Back - returns to menu without saving changes
-- Save - saves changes
-- Reset - resets all values to default and saves them
+- Lets the player customize:
+   - Fullscreen toggle
+   - Audio volume
+   - Mouse sensitivity
+   - Keybindings
+- Keybinds also update in-game prompts (e.g., tutorial text or UI hints)
+- Back – Return to the menu without saving
+- Save – Apply and save changes
+- Reset – Revert all settings to default and save
 
 ### Credits
 ![image](https://github.com/user-attachments/assets/53a2ccc5-dcab-474e-a64a-a05e7bd98885)
-- Shows all people that contributed to the project
-- Back - returns to the menu
+- Lists all contributors to the project
+- Back – Return to the main menu
 
 ### Pause
 ![image](https://github.com/user-attachments/assets/e5fcf981-ef55-4a28-b7c3-ff7c966b9a97)
-- Ingame pause screen invoked by a pause keybind or game loosing focus
-- Resume - continue playing from the moment of the pause
-- Menu - leave the current level and return to main menu
+- Triggered via pause key or when the game window loses focus
+- Resume – Continue the current level
+- Menu – Exit to the main menu
 
 ### Victory
 ![image](https://github.com/user-attachments/assets/a91fdbfe-124a-4218-aa2e-4407ed8d987c)
@@ -50,18 +62,26 @@ Color scheme for the UI follows the character design. As seen on all screens, th
 
 ### Defeat
 ![image](https://github.com/user-attachments/assets/2bdc7ce3-9d0e-4bbd-9ea8-f7d21c0d57f2)
-- Restart - replay the level
-- Menu - return to main menu
+- Displayed upon player failure
+- Restart – Try the level again
+- Menu – Return to the main menu
+
 
 ## Ideas & Refinements
 
-### Mouseketeer and UI
-In the Menu: 
-- Mouseketeer should followed the mouse cursor or the focused UI element
-- Mouseketeer should "stab" the button
+### Mouseketeer Interaction in Menu
+- The Mouseketeer should react to the mouse or selected button (e.g., turning to face it)
+- The character should perform a stabbing animation when a button is pressed
 
 ### Victory and Defeat Screen
-- Show additional data, e.g. damage dealt / taken, time to finish, score, achievements
+- Add performance statistics:
+   - Time taken
+   - Damage dealt/received
+   - Score or rank
+   - Optional achievement progress
 
 ### Settings Screen
-- Include additional options and graphical presets.
+- Consider adding:
+   - Graphical presets (Low / Medium / High)
+   - Controller support options 
+   - Anything else common in other games. (e.g. invert camera controls)
