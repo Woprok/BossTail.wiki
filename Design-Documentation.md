@@ -19,8 +19,8 @@
 ### Levels
 * **Tutorial**
   * [Tutorial](https://github.com/Woprok/BossTail/wiki/Design-Tutorial)  
-  * [The Angry Dummy](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy)  
-  * [The Angry Dummy Phase 3](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-3)  
+  * [The Angry Dummy Phase 1](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-1)  
+  * [The Angry Dummy Phase 2](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-2)  
 * **Croaker**
   * [Croaker](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker)  
   * [Croaker Phase 2 Rework](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)  
