@@ -38,8 +38,6 @@ The in-game UI (HUD) provides essential feedback to the player without overwhelm
 
 ### Player Action Bar
 ![image](https://github.com/user-attachments/assets/44501801-727d-4649-a03e-2b07afccbb4c)  
-![image](https://github.com/user-attachments/assets/e38eb3ff-9931-412b-8bba-1ecbc5fea0dc)
-![image](https://github.com/user-attachments/assets/5315f340-ee8a-43b2-a2bb-25e584e527a4)
 
 - Shows all player abilities in order from left to right: 
    - Melee Attack
@@ -51,8 +49,10 @@ The in-game UI (HUD) provides essential feedback to the player without overwhelm
    - Red - Ability on cooldown
    - Ranged Common Attack - Pebble   
    shows available ammunition 3 dots: Green - available, Red - used
+![image](https://github.com/user-attachments/assets/e38eb3ff-9931-412b-8bba-1ecbc5fea0dc)
    - Ranged Special Attack - Fly     
    Replaces pebble UI when the Fly is available
+![image](https://github.com/user-attachments/assets/30e3e715-2b46-4046-8a65-eda42723359e)
    - Jump works as progress bar, showing the jump height
 
 ### Tutorial Hints
