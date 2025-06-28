@@ -44,6 +44,9 @@ Main data sources for the HUD. Signals from these models drive updates to the he
 ### Notes
 Most data is defined as `.tres resources`. Script changes may not take effect unless the resource is explicitly modified or reloaded.
 
+## Controls and Screens
+Basic overview of all controls and screens.  
+
 ### Controls:
 #### [ActionButton](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/ActionButton)  
 Visual representation of actions in the Action Bar. Handles visual state ready/cooldown. Current version is not a button as the control scheme does not allow mouse in the HUD.
@@ -81,11 +84,8 @@ Displays credits. Simple screen with no additional logic.
 #### In-Game Screens
 Screens derived from `GameScreenBase` → `HUDScreen`, `NoneScreen`  
 In other words, screens that are active during the gameplay. 
-- `NoneScreen` shows no UI elements, used for cinematics
-- [`HUDScreen`](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/HUDScreen.gd)
-Screens that are use-able only during the game.  
-HUDScreen is collection of various widgets/controls: HealthBars, TutorialHints, Actions, TutorialHints
-[HUDScreen script](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/HUDScreen.gd) is responsible for updating all widgets/controls to show correct value during the game.
-
-* PausaScreenBase - PauseScreen, VictoryScreen, DefeatScreen   
-Screens that are use-able, when game is paused.
+- [NoneScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/NoneScreen.tscn) shows no UI elements, used for cinematics
+- [HUDScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/HUDScreen.gd) shows and updates: HealthBars, Actions and TutorialHints
+#### Pauseable In-Game Screens
+Screens derived from `PausableScreenBase` → `PauseScreen`, `VictoryScreen`, `DefeatScreen`   
+Game is paused, when these screens are showed.  
