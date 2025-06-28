@@ -10,8 +10,8 @@
 * **Combat**
   * [Combat Systems](https://github.com/Woprok/BossTail/wiki/Design-Combat)    
 * **User Interface**
+  * [UI & Screens](https://github.com/Woprok/BossTail/wiki/Design-User-Interface-Screens)  
   * [HUD](https://github.com/Woprok/BossTail/wiki/Design-User-Interface-HUD)  
-  * [Screens](https://github.com/Woprok/BossTail/wiki/Design-User-Interface-Screens)  
 * **Core Systems**
   * [Boss Phases](https://github.com/Woprok/BossTail/wiki/Design-System-Boss-Phases)  
 
