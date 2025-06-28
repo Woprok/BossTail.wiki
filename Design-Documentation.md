@@ -24,6 +24,7 @@
 * **Croaker**
   * [Croaker](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker)  
   * [Croaker Phase 2 Rework](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)  
+  * [Croaker Phase 3](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-3)
   * [Croaker Minions](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Minions)  
 * **Snake**
   * [The Snake](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Snake)
