@@ -1,6 +1,6 @@
 # The Angry Dummy (Tutorial Boss)
 
-## Phase 2 - Basic Combat
+## Phase 1 - Basic Combat
 
 ### Transition
 
