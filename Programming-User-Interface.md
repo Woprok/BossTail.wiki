@@ -30,23 +30,19 @@ Defines screen types using the `enum Mode`, which is used by `UIManager` to swit
 Defines the primary theme for UI screens. Custom controls typically use additional dedicated theme resources.
 * [Input Prompts](https://github.com/Woprok/BossTail/tree/master/user_interface/input_prompts)  
 Input prompts use a font to render glyphs inside a `RichTextLabel`. Scripts convert Godot's `enum Key` into symbols that represent glyph in the font. 
-Used notably in [TutorialHint](https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to dynamically replace key names in tutorial messages based on actual keybindings.
-
-Used in [TutorialHint](https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to replace `key codes` in tutorial messages based on actual `keybindings`.
-
-(https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to set text by converting Prompt to Key to Symbol. Thus replacing tutorial actions as defined in [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd) with Symbols.
-* [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd)
-Game shows tutorial only in single level, so this contains all texts showed in the tutorial. This is written as general class, thus any boss level is actually able to show different Tutorial, if desired.
+Used in [TutorialHint](https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to replace `tutorial key codes` in tutorial messages based on actual `keybindings`.
+* [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd)  
+Contains all text and tips displayed in the tutorial. Although only used in tutorial level currently, the system supports per-level tutorials via the `boss data model` that holds reference to `TutorialDataModel scene`.
 * [UserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/UserSettings.gd) and [LocalUserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/LocalUserSettings.gd)  
-Represent persistent configuration / preferences as edited by user.  
-UserSettings is handling saving, loading and applying the changes on start up and on saving changes in settings screen.  
-Most importantly it defines keys that can be rebinded.  
-LocalUserSettings is resource structure that represents user changes to default settings. Importantly it contains ResetValues that sets all values to default.    
+Manage persistent user configuration and preferences.  
+- `UserSettings` handles saving, loading, and applying settings on game launch and in the settings.  
+`keybindable action` for settings are defined here.
+- `LocalUserSettings` represents the actual data structure holding customizable options and includes `ResetValues` to restore defaults.
 * [PlayerDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/PlayerDataModel.gd) and [BossDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/BossDataModel.gd) DataModel  
-This is main bridge between UI and Gameplay. HUD uses these resources and their signals to update values in HUD controls.
+Main data sources for the HUD. Signals from these models drive updates to the health bars, action indicators, and other HUD components.
 
 ### Notes
-Most of these are defined as resources. Thus to apply changes you need to edit resource as script changes might not apply.
+Most data is defined as `.tres resources`. Script changes may not take effect unless the resource is explicitly modified or reloaded.
 
 ### Controls:
 #### [ActionButton](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/ActionButton)  
