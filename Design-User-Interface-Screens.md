@@ -45,7 +45,23 @@ Color scheme for the UI follows the character design. As seen on all screens, th
 ![image](https://github.com/user-attachments/assets/a91fdbfe-124a-4218-aa2e-4407ed8d987c)
 - Shown on player successfully finishing the level
 - Continue - moves player to next level, if there is any
-- Re
+- Restart - replay the level
+- Menu - return to main menu
 
 ### Defeat
 ![image](https://github.com/user-attachments/assets/2bdc7ce3-9d0e-4bbd-9ea8-f7d21c0d57f2)
+- Restart - replay the level
+- Menu - return to main menu
+
+## Ideas & Refinements
+
+### Mouseketeer and UI
+In the Menu: 
+- Mouseketeer should followed the mouse cursor or the focused UI element
+- Mouseketeer should "stab" the button
+
+### Victory and Defeat Screen
+- Show additional data, e.g. damage dealt / taken, time to finish, score, achievements
+
+### Settings Screen
+- Include additional options and graphical presets.
