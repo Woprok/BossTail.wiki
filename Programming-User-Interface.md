@@ -89,3 +89,6 @@ In other words, screens that are active during the gameplay.
 #### Pauseable In-Game Screens
 Screens derived from `PausableScreenBase` → `PauseScreen`, `VictoryScreen`, `DefeatScreen`   
 Game is paused, when these screens are showed.  
+- [PauseScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/PauseScreen.gd)
+- [VictoryScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/VictoryScreen.gd)
+- [DefeatScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/DefeatScreen.gd)
