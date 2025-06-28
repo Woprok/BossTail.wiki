@@ -21,16 +21,16 @@
   * [Tutorial](https://github.com/Woprok/BossTail/wiki/Design-Tutorial)  
   * [The Angry Dummy Phase 0](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-0)
   * [The Angry Dummy Phase 1](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-1)  
-  * [The Angry Dummy Phase 2](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-2)  
+  * [The Angry Dummy Phase 2](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Angry-Dummy-Phase-2) (Extension)  
 * **Croaker**
   * [Croaker](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker)  
   * [Croaker Phase 1](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-1)
   * [Croaker Phase 2](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)
   * [Croaker Phase 2 Rework](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-2)  
   * [Croaker Phase 3](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Phase-3)
-  * [Croaker Minions](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Minions)  
+  * [Croaker Minions](https://github.com/Woprok/BossTail/wiki/Design-Boss-Croaker-Minions) (Extension)  
 * **Snake**
-  * [The Snake](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Snake)
+  * [The Snake](https://github.com/Woprok/BossTail/wiki/Design-Boss-The-Snake) (Concept)
 
 
 ### Feedback  
