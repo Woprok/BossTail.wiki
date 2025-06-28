@@ -1,27 +1,40 @@
 # UI and UI Data
 
-The game uses a screen-based UI system managed by a single `UIManager` object. The `UIManager` controls which screen is active and handles transitions between screens. Screens are placed on the `CanvasLayer` of `UIManager` scene.
-All screens derive from a common base class `ScreenBase`.
+The game uses a screen-based UI system managed by a single [UIManager script](https://github.com/Woprok/BossTail/blob/master/user_interface/UIManager.gd) object. The `UIManager` controls which screen is currently active and handles transitions between them. All screens are placed on the `CanvasLayer` in the [UIManager scene](https://github.com/Woprok/BossTail/blob/master/user_interface/UIManager.tscn).
 
-UI Data are presented by various resources such as [UserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/UserSettings.gd). In general UI does not access data from the game directly, but indirectly using resources and signals. Thus it's trying to be separated from the game logic as much as possible.
+All UI screens inherit from a shared abstract base class [ScreenBase](https://github.com/Woprok/BossTail/blob/master/user_interface/ScreenBase.gd).
+
+UI data is decoupled from the gameplay logic and presented primarily through the external resources (e.g., [UserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/UserSettings.gd)) and signals (e.g., [GameEvents](https://github.com/Woprok/BossTail/blob/master/GameEvents.gd)). 
+
+[Game Instance](https://github.com/Woprok/BossTail/blob/master/GameInstance.gd) functionality includes: 
+ - switching UI 
+ - pausing / unpausing the game 
+ - preloading, transitions, restarting and switching levels
+ - start up
+ - quit
 
 ## Core Classes:
 * [UIManager script](https://github.com/Woprok/BossTail/blob/master/user_interface/UIManager.gd) and [UIManager scene](https://github.com/Woprok/BossTail/blob/master/user_interface/UIManager.tscn)   
-Manages which UI screen is currently shown and handles switching between screens.
+Manages active UI screens and handles transitions between them.
 * [ScreenBase script](https://github.com/Woprok/BossTail/blob/master/user_interface/ScreenBase.gd)   
-Abstract base class for all UI screens. Individual screens extend this class to implement specific functionality.
+Abstract base class for all UI screens. Individual screens extend this class to implement their own logic.
 * [GameScreenBase script](https://github.com/Woprok/BossTail/blob/master/user_interface/GameScreenBase.gd)   
-Common parent for in-game screens, to ensure that we correctly handle hiding mouse, when game is running.
+Shared base class for in-game screens. Handles hiding the mouse cursor during gameplay.
 * [PausableScreenBase script](https://github.com/Woprok/BossTail/blob/master/user_interface/PauseableScreenBase.gd)   
-Common parent for pausable screens, to ensure that we correctly handle showing mouse, when game is paused.
+Shared base class for screens shown when the game is paused. Handles displaying the mouse cursor in paused state.
 * [UI Types](https://github.com/Woprok/BossTail/blob/master/user_interface/UITypes.gd)
-Switching screens is defined using `enum Mode`
+Defines screen types using the `enum Mode`, which is used by `UIManager` to switch between screens.
 
 ## Core Assets and Data:
 * [UIMenuTheme resource](https://github.com/Woprok/BossTail/blob/master/user_interface/assets/UIMainTheme.tres)
-Defines primary theme for all UI. Most custom controls has also separate theme resources.
+Defines the primary theme for UI screens. Custom controls typically use additional dedicated theme resources.
 * [Input Prompts](https://github.com/Woprok/BossTail/tree/master/user_interface/input_prompts)  
-Input prompts are using font for displaying the glyphs in RichTextLabel control. Each glyph is defined as symbol in font. Input Prompts scripts handle conversion from godot Key enum to symbol. This is used in [TutorialHint](https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to set text by converting Prompt to Key to Symbol. Thus replacing tutorial actions as defined in [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd) with Symbols.
+Input prompts use a font to render glyphs inside a `RichTextLabel`. Scripts convert Godot's `enum Key` into symbols that represent glyph in the font. 
+Used notably in [TutorialHint](https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to dynamically replace key names in tutorial messages based on actual keybindings.
+
+Used in [TutorialHint](https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to replace `key codes` in tutorial messages based on actual `keybindings`.
+
+(https://github.com/Woprok/BossTail/blob/master/user_interface/controls/Tutorials/TutorialHint.gd) to set text by converting Prompt to Key to Symbol. Thus replacing tutorial actions as defined in [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd) with Symbols.
 * [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd)
 Game shows tutorial only in single level, so this contains all texts showed in the tutorial. This is written as general class, thus any boss level is actually able to show different Tutorial, if desired.
 * [UserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/UserSettings.gd) and [LocalUserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/LocalUserSettings.gd)  
