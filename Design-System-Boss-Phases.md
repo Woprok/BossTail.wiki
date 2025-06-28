@@ -9,7 +9,7 @@ Different bosses can use different structural patterns:
 Phases are linear. Each phase has clear start and end.
 
 ### Repetitive: A → B → A → B
-Phases are repeated based on certain conditions: such as damage taken, time elapsed.
+Phases are repeated based on triggers: damage taken, time elapsed ...
 
 ### Combined
 Boss Phases are combination of both approaches above.
