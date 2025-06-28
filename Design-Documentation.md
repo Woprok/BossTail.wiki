@@ -5,8 +5,8 @@
 ### Character & Systems:
 
 * **Character**
-  * [Character Movement](https://github.com/Woprok/BossTail/wiki/Design-Character-Camera)  
-  * [Character Camera](https://github.com/Woprok/BossTail/wiki/Design-Character-Movement)  
+  * [Character Camera](https://github.com/Woprok/BossTail/wiki/Design-Character-Camera)  
+  * [Character Movement](https://github.com/Woprok/BossTail/wiki/Design-Character-Movement)  
 * **Combat**
   * [Combat Systems](https://github.com/Woprok/BossTail/wiki/Design-Combat)    
 * **User Interface**
