@@ -47,6 +47,7 @@ The in-game UI (HUD) provides essential feedback to the player without overwhelm
 - Visual indicators:
    - Green - Ability available
    - Red - Ability on cooldown
+![image](https://github.com/user-attachments/assets/e137e195-1437-4a33-ba51-e46841362083)
    - Ranged Common Attack - Pebble   
    shows available ammunition 3 dots: Green - available, Red - used
 ![image](https://github.com/user-attachments/assets/e38eb3ff-9931-412b-8bba-1ecbc5fea0dc)
