@@ -22,7 +22,7 @@ The in-game UI (HUD) provides essential feedback to the player without overwhelm
 ### None
 ![image](https://github.com/user-attachments/assets/ab7563fc-c9f7-487e-9a7b-75afd2a102e3)
 - Used during cutscenes or narrative moments.
-- Does not contain any UI elements to allow full visual focus.
+- Immersive, no UI elements are visible.
 
 ## UI Elements
 
