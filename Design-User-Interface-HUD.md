@@ -27,25 +27,39 @@ The in-game UI (HUD) provides essential feedback to the player without overwhelm
 ## UI Elements
 
 ### Boss Health Bar
-![image](https://github.com/user-attachments/assets/44501801-727d-4649-a03e-2b07afccbb4c)  
-- Shows boss current HP
-- Animated on damage taken
-### Player Health Bar
 ![image](https://github.com/user-attachments/assets/19d282eb-5333-4eed-aa7c-36f73f872e9f)  
-- Shows player current HP
-- Animated on damage taken
-### Player Action Bar
+- Displays the boss's current health
+- Animated when taking damage for visual feedback
+
+### Player Health Bar
 ![image](https://github.com/user-attachments/assets/888f62f5-ed85-477b-8537-d66c18eb971e)  
-- Shows all player actions: Melee Attack, Ranged Attack, Dash, Jump
+- Displays the player’s current health
+- Animates when taking damage for visual feedback
+
+### Player Action Bar
+![image](https://github.com/user-attachments/assets/44501801-727d-4649-a03e-2b07afccbb4c)  
+![image](https://github.com/user-attachments/assets/e38eb3ff-9931-412b-8bba-1ecbc5fea0dc)
+![image](https://github.com/user-attachments/assets/5315f340-ee8a-43b2-a2bb-25e584e527a4)
+
+- Shows all player abilities in order from left to right: 
+   - Melee Attack
+   - Ranged Attack
+   - Dash
+   - Jump
 - Visual indicators:
-   - Green - available
-   - Red - cooldown
-- Jump works as progress bar, showing the jump height
+   - Green - Ability available
+   - Red - Ability on cooldown
+   - Ranged Common Attack - Pebble   
+   shows available ammunition 3 dots: Green - available, Red - used
+   - Ranged Special Attack - Fly     
+   Replaces pebble UI when the Fly is available
+   - Jump works as progress bar, showing the jump height
+
 ### Tutorial Hints
 ![image](https://github.com/user-attachments/assets/989a2603-c3b2-4a91-8638-fce8d88d93c9)  
-- Shows current tutorial data
-   - Tip Goal  
-   - Tip Flavor
-   - Tip Title
-   - Tip Description
-- Tip Description supports Input Prompts, showing current keybinds 
+- Provides instructions during tutorial levels:
+   - Tip Goal - Current objective 
+   - Tip Flavor - Optional narrative/supporting context
+   - Tip Title - Short label that described Tutorial step
+   - Tip Description - Main content, can include input prompts 
+- Input prompts are updated based on user keybinds
