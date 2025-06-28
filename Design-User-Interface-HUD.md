@@ -46,15 +46,15 @@ The in-game UI (HUD) provides essential feedback to the player without overwhelm
    - Jump
 - Visual indicators:
    - Green - Ability available
-   - Red - Ability on cooldown
-![image](https://github.com/user-attachments/assets/e137e195-1437-4a33-ba51-e46841362083)
-   - Ranged Common Attack - Pebble   
-   shows available ammunition 3 dots: Green - available, Red - used
-![image](https://github.com/user-attachments/assets/e38eb3ff-9931-412b-8bba-1ecbc5fea0dc)
-   - Ranged Special Attack - Fly     
-   Replaces pebble UI when the Fly is available
-![image](https://github.com/user-attachments/assets/30e3e715-2b46-4046-8a65-eda42723359e)
-   - Jump works as progress bar, showing the jump height
+   - Red - Ability on cooldown  
+![image](https://github.com/user-attachments/assets/e137e195-1437-4a33-ba51-e46841362083)  
+   - Ranged Common Attack - Pebble    
+   shows available ammunition 3 dots: Green - available, Red - used  
+![image](https://github.com/user-attachments/assets/e38eb3ff-9931-412b-8bba-1ecbc5fea0dc)  
+   - Ranged Special Attack - Fly       
+   Replaces pebble UI when the Fly is available  
+![image](https://github.com/user-attachments/assets/30e3e715-2b46-4046-8a65-eda42723359e)  
+   - Jump works as progress bar, showing the jump height  
 
 ### Tutorial Hints
 ![image](https://github.com/user-attachments/assets/989a2603-c3b2-4a91-8638-fce8d88d93c9)  
