@@ -1,7 +1,15 @@
 # Boss Phases
 
-Each boss will consist of multiple phases.
+Each boss fight is composed of multiple phases, which define distinct behavior patterns, attack combinations, and environmental interactions. Phase transitions are designed to escalate challenge, introduce new mechanics, or require different player responses.
 
-- Linear: A -> B -> C (Boss A) 
-- Repetitive: A -> B -> A -> B (Boss B)
-- Combined: combination of both approaches, where certain phases repeats until a trigger for next phase is triggered.
+Different bosses can use different structural patterns:
+
+## Linear: A → B → C
+Phases are linear. Each phase has clear start and end.
+
+## Repetitive: A → B → A → B
+Phases are repeated based on certain conditions: such as damage taken, time elapsed.
+
+## Combined
+Boss Phases are combination of both approaches above.
+
