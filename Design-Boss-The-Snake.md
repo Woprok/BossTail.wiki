@@ -1,4 +1,3 @@
-TODO this is only initial idea / concept. This is not planned to be implemented. We barely have to provide 2nd real boss design, even if we pretend that Dummy is 1st boss and Frog 2nd.
 # Boss Fight: The Serpent of the Rails
 **Concept Summary**  
 A massive snake-like creature attacks a high-speed train, forcing the player to navigate a dynamic battlefield of moving train cars while evading and countering its attacks.  
