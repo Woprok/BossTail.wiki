@@ -1,5 +1,5 @@
 
-## Phase 0 - Dummy Chase
+## Phase 0 - The Angry Dummy Chase
 
 ### Concept
 
