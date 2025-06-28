@@ -6,7 +6,7 @@ All UI screens inherit from a shared abstract base class [ScreenBase](https://gi
 
 UI data is decoupled from the gameplay logic and presented primarily through the external resources (e.g., [UserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/UserSettings.gd)) and signals (e.g., [GameEvents](https://github.com/Woprok/BossTail/blob/master/GameEvents.gd)). 
 
-[Game Instance](https://github.com/Woprok/BossTail/blob/master/GameInstance.gd) functionality includes: 
+[Game Instance](https://github.com/Woprok/BossTail/blob/master/GameInstance.gd) contains following UI related functionality: 
  - switching UI 
  - pausing / unpausing the game 
  - preloading, transitions, restarting and switching levels
@@ -36,7 +36,7 @@ Contains all text and tips displayed in the tutorial. Although only used in tuto
 * [UserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/UserSettings.gd) and [LocalUserSettings](https://github.com/Woprok/BossTail/blob/master/data_resources/LocalUserSettings.gd)  
 Manage persistent user configuration and preferences.  
 - `UserSettings` handles saving, loading, and applying settings on game launch and in the settings.  
-`keybindable action` for settings are defined here.
+Keybinds in the settings use `customizable_keybinds` to allow customizing keys for the actions.  
 - `LocalUserSettings` represents the actual data structure holding customizable options and includes `ResetValues` to restore defaults.
 * [PlayerDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/PlayerDataModel.gd) and [BossDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/BossDataModel.gd) DataModel  
 Main data sources for the HUD. Signals from these models drive updates to the health bars, action indicators, and other HUD components.
@@ -46,34 +46,43 @@ Most data is defined as `.tres resources`. Script changes may not take effect un
 
 ### Controls:
 #### [ActionButton](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/ActionButton)  
-Control for Action Bar Actions. Mainly visuals and how they change, when used.  
-Currently does not implement any button functionality.  
+Visual representation of actions in the Action Bar. Handles visual state ready/cooldown. Current version is not a button as the control scheme does not allow mouse in the HUD.
 #### [AmmoIndicator](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/Ammo)  
-Ammo Indicator is control placed on top of the Action Button to display current ammo status. Ammo Circles can draw either circles or fly.  
-[Ammo Status](https://github.com/Woprok/BossTail/blob/master/data_resources/AmmoStatus.gd) describes data that are used in Ammo Indicator.
+Ammo Indicator is control placed over an Action Button to represent ammo status.
+- Ammo Circles are used to draw either circles or fly.
+- [Ammo Status](https://github.com/Woprok/BossTail/blob/master/data_resources/AmmoStatus.gd) describes data that are used in Ammo Indicator.
 #### [HealthBar](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/HealthBars)  
-Controls for showing both Boss and Player health. Basically, wrapper around the progress bar with additional features such as tween and label.     
-[Health Status](https://github.com/Woprok/BossTail/blob/master/data_resources/HealthStatus.gd) describes data that are used in Health Bars.
+Controls for displaying both Boss and Player health. Wrapper around the progress bar with additional features such as damage tweening and label.     
+- [Health Status](https://github.com/Woprok/BossTail/blob/master/data_resources/HealthStatus.gd) describes data that are used in Health Bars.
 #### [Settings](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/Settings)  
-Contains KeybindList and KeybindSettingControl that are used for creating, changing and outputting list of keybindings that can be applied to the game.  
-This list is transformed into array of [KeybindSetting](https://github.com/Woprok/BossTail/blob/master/data_resources/KeybindSetting.gd) for each keybind.  
-
-This is most complicated code chain in the UI to follow as it interacts with Controls, Input Prompts and Tutorial.
+Includes controls for listing and modifying keybindings: 
+- KeybindList
+- KeybindSettingControl   
+Keybinding data is saved as an array of [KeybindSetting](https://github.com/Woprok/BossTail/blob/master/data_resources/KeybindSetting.gd)  
 
 #### [Tutorials](https://github.com/Woprok/BossTail/tree/master/user_interface/controls/Tutorials)  
-TutorialHint is control that displays data from [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd)
+Contains TutorialHint, the control that renders tutorial messages based on [TutorialDataModel](https://github.com/Woprok/BossTail/blob/master/data_resources/TutorialDataModel.gd).  
+- Utilizes input prompts to format the text.
 
 ### List of Screens:
-* MenuScreen   
-Simple Menu screen that serves as default screen.
-* SettingsScreen   
-Handles reset and save of various customize-able settings. Included options are: Fullscreen Toggle, Audio Volume, Mouse Sensitivity, Keybinds.  
-This screen uses data from UserDataSettings and LocalUserSettings. In general, LocalUserSettings is storing values and UserDataSettings contains methods and functionality for applying or changing settings across the game.  
-* LevelScreen   
-Simple UI for selecting level to play. Supports some basic debug functionality to enable/show additional development levels.
-* CreditsScreen  
-Simple Credits screen with no special functionality.
-* GameScreenBase - HUDScreen, NoneScreen   
+#### [MenuScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/MenuScreen.gd)   
+Default entry screen with standard options (Play, Settings, Credits, Quit).
+#### [SettingsScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/SettingsScreen.gd)   
+Allows players to configure: 
+- Fullscreen Toggle
+- Audio Volume
+- Mouse Sensitivity
+- Keybindings  
+Uses `UserSettings` to apply changes and `LocalUserSettings` to store them.
+#### [LevelScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/LevelScreen.gd)   
+Displays available levels to play. Includes debug-only levels if debug mode is active.
+#### [CreditsScreen](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/CreditsScreen.tscn)   
+Displays credits. Simple screen with no additional logic.  
+#### In-Game Screens
+Screens derived from `GameScreenBase` → `HUDScreen`, `NoneScreen`  
+In other words, screens that are active during the gameplay. 
+- `NoneScreen` shows no UI elements, used for cinematics
+- [`HUDScreen`](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/HUDScreen.gd)
 Screens that are use-able only during the game.  
 HUDScreen is collection of various widgets/controls: HealthBars, TutorialHints, Actions, TutorialHints
 [HUDScreen script](https://github.com/Woprok/BossTail/blob/master/user_interface/screens/HUDScreen.gd) is responsible for updating all widgets/controls to show correct value during the game.
