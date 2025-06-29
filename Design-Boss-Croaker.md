@@ -15,7 +15,7 @@ FROG, FLY, FEEDING, PLATFORMS, SWAMP, WATER, SWIMMING, BUBBLES, LAVA
 ### Targeted Elements & Features
 **Platforming focus:** Each phase forces the player to adapt and react to ever changing platforming challenges.  
 **Environmental progression:** The setting escalates from a swamp to a boiling lake, then a volcanic battlefield.  
-**Strategic fly mechanics:** Flies, give player limited controll over Frog.  
+**Minion Strategy:** Player needs to deal with swarms of flies. Flies can be thrown, giving player limited control over the Frog.   
 **Persistent attacks:** Each phase adds new attacks or twists, while retaining previous ones.  
 
 # Phases
