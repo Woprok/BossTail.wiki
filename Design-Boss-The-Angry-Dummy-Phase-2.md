@@ -1,5 +1,5 @@
 # Unique Phase
-This extension describes additional phase / replacement for basic phase 2 for tutorial to showcase more possibilities early.
+This extension describes additional phase to showcase more complex boss early.
 
 ## Phase 2 - Angry Dummy
 
