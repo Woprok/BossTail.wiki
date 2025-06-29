@@ -1,4 +1,4 @@
-# Unique Phase
+# Unique Phase (Extension Phase, This is not a part of MVP)
 This extension describes additional phase to showcase more complex boss early.
 
 ## Phase 2 - Angry Dummy
