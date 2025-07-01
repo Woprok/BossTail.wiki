@@ -1,4 +1,4 @@
-## Art Direction
+# Art Direction
 - The original intention was to achieve a stylized two dimensional look to the game. To achieve that, objects would be only defined by their shape, texture and by using a flat (only ambient) shading - so no shadows. 
 - During development, the lack of shadows hindered the platforming part of the game and so a simplified per-fragment shading was returned to most of the materials.
 
@@ -44,7 +44,7 @@
 - The goal of these textures was to bring in some illusion of depth to the models, but also for it to be visibly flat when the viewing angle changes.
 - The textures were hand painted using a limited colour palette and usually only a single hue with 3 value variations per material - Shadow colour, midtone and highlight.
 
-# Rigging
+## Rigging
 - All the characters recieved fairly complex rigs with both IK and FK chains for limbs and other appendages and also additional constraints that allow for stretch in the bones. They were built out of rigify’s metarig building blocks and then extended and altered further to meet the needs of the model’s features.
 
 <img src=https://github.com/user-attachments/assets/c16c7f60-fb33-4bc7-b034-ac795d5a3101 width = 53%> <img src=https://github.com/user-attachments/assets/b8f9028d-e0b6-415d-bd4f-584b0c6ea32f width= 37%>
