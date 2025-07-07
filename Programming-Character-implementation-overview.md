@@ -70,7 +70,7 @@ Inherits from `PlayerBase` and customizes behavior specifically for the tutorial
 - Includes tutorial-specific states, events, and helper data to guide player progression and mechanics understanding  
 
 ## Game Loop
-In the player’s game loop (`_physics_process()`), the appropriate functions from the parent class are called.
+In the player’s game loop (`_physics_process(delta)`), the appropriate functions from the parent class are called.
 It performs the following tasks in order:
 - Camera Handling
 - Process input
