@@ -66,14 +66,28 @@
 ![toad_antic_shapes](https://github.com/user-attachments/assets/b4a8bec5-d82d-44f4-bf9a-a65c31234fa4)
 ![dummy_antic_shapes](https://github.com/user-attachments/assets/55993f56-6e76-4858-a853-8be87215d49e)
 
-- TODO: gifs of some anim playblasts
+- Some of the animations 
+
+![idle](https://github.com/user-attachments/assets/2e0cdc1f-72e9-4ffe-80fc-e8e9ec1b2926)
+![stab](https://github.com/user-attachments/assets/cc74a390-7c13-48ae-ab42-80041ec530a1)
+
+![swipe](https://github.com/user-attachments/assets/6bafc695-f3ea-499e-b0f6-fb2b4c70c244)
+![slam](https://github.com/user-attachments/assets/6e312573-45ac-4f39-8d48-83123642e024)
+
+![slash](https://github.com/user-attachments/assets/48af7c70-fe48-4c8c-9115-3e1ba5f7c1ee)
+
 
 - Note: A lot of the animations were left only in a blocking stage due to time constraints and other priorities in the project - so only key poses for each motion were keyed and their transitions were left in a near-default bezier interpolation.
 
 ## VFX
 - In this project I utilised both the builtin particle systems and custom mesh uv offset based effects
 
-- TODO: examples
 
+<img src=https://github.com/user-attachments/assets/c364cf4e-acb1-4c98-bff1-e5dd1f4ab1f0 width=32%> <img width=32% alt="glow" src="https://github.com/user-attachments/assets/766b9a56-dfa4-4687-b243-49b8d5f81149" /> <img src=https://github.com/user-attachments/assets/3e3294fd-3739-4057-a62e-3099c2b13d3e width=32%>
+![bubble](https://github.com/user-attachments/assets/5c8fb5e1-0631-40b0-a437-2d779370dc82)
+
+<img src=https://github.com/user-attachments/assets/b2a72b49-d110-4559-b2bf-661a40483add width=40%> <img src=https://github.com/user-attachments/assets/5b976bc0-f6d7-43a9-a2cc-6569aa20f9c7 width=40%>
+![stun](https://github.com/user-attachments/assets/e2a57dca-9297-47b0-818f-b5b9c68a159c)
+![stun-whole](https://github.com/user-attachments/assets/71cd16b1-3d97-449e-a19d-d0fe95cf89ff)
 
 
