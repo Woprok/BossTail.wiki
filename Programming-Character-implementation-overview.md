@@ -85,7 +85,7 @@ The `Player`'s death ends the game.
 
 ## Communication and Interaction
 ### Input Handling
-The player script processes input events (keyboard) to control movement, jumping, dashing, and attacking. These inputs drive the internal state machine and animations.
+The player script processes input events (keyboard) to control movement, jumping, dashing, and attacking.
 ### Signals
 The player emits signals to notify other systems of important state changes such as
 - `OnHealthChanged`: Emitted whenever the player’s health value changes. Used to update health UI elements.
