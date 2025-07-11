@@ -2,9 +2,7 @@
 
 ## Pages
 
-TODO
-
-### Programming (TODO)
+### Programming
 * [**Architecture Overview**](https://github.com/Woprok/BossTail/wiki/Programming-Architecture-Overview)
 * [**Character implementation overview**](https://github.com/Woprok/BossTail/wiki/Programming-Character-implementation-overview)
 * [**Boss implementation overview**](https://github.com/Woprok/BossTail/wiki/Programming-Boss-implementation-overview)
