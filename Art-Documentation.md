@@ -88,6 +88,10 @@
 
 <img src=https://github.com/user-attachments/assets/b2a72b49-d110-4559-b2bf-661a40483add width=40%> <img src=https://github.com/user-attachments/assets/5b976bc0-f6d7-43a9-a2cc-6569aa20f9c7 width=40%>
 ![stun](https://github.com/user-attachments/assets/e2a57dca-9297-47b0-818f-b5b9c68a159c)
+
+<img width="33%" alt="helix_mesh" src="https://github.com/user-attachments/assets/00729d3b-5fad-4ce3-a793-f3cf59a5b103" />
+<img width="33%" alt="helix_textured" src="https://github.com/user-attachments/assets/dc373c3e-417d-45ff-9698-2defddf0489d" />
+
 ![stun-whole](https://github.com/user-attachments/assets/71cd16b1-3d97-449e-a19d-d0fe95cf89ff)
 
 
